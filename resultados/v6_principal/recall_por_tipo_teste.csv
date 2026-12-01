@@ -1,0 +1,16 @@
+Label,total_teste,IF_marcados,SVM_marcados,IF_taxa_%,SVM_taxa_%
+BENIGN,310778,31091,15836,10.0,5.1
+DoS Hulk,86363,77824,77637,90.11,89.9
+DDoS,64007,40607,40551,63.44,63.35
+PortScan,45347,124,693,0.27,1.53
+DoS GoldenEye,5143,4040,3756,78.55,73.03
+FTP-Patator,2966,0,2,0.0,0.07
+DoS slowloris,2692,1589,1651,59.03,61.33
+DoS Slowhttptest,2614,2187,2391,83.66,91.47
+SSH-Patator,1610,1,1,0.06,0.06
+Bot,974,20,24,2.05,2.46
+Web Attack - Brute Force,735,38,37,5.17,5.03
+Web Attack - XSS,326,8,8,2.45,2.45
+Infiltration,18,15,15,83.33,83.33
+Web Attack - Sql Injection,10,0,0,0.0,0.0
+Heartbleed,5,5,5,100.0,100.0

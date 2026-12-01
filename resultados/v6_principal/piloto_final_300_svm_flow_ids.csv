@@ -1,0 +1,301 @@
+flow_id_interno,Label,detector_previu_anomalo,is_attack
+543366,Bot,1,True
+29247,DDoS,1,True
+2461729,DoS GoldenEye,1,True
+2052105,DoS Hulk,1,True
+2166028,BENIGN,1,False
+1976481,DoS Slowhttptest,1,True
+1942318,DoS slowloris,1,True
+1557628,FTP-Patator,1,True
+2416407,Heartbleed,1,True
+880161,BENIGN,1,False
+1234447,Infiltration,1,True
+381239,PortScan,1,True
+1661960,SSH-Patator,1,True
+1378825,Web Attack - Brute Force,1,True
+1134006,BENIGN,1,False
+1416706,Web Attack - XSS,1,True
+494340,Bot,1,True
+115240,DDoS,1,True
+2389081,DoS GoldenEye,1,True
+1513842,BENIGN,1,False
+1981926,DoS Hulk,1,True
+1978338,DoS Slowhttptest,1,True
+1954398,DoS slowloris,1,True
+1563549,FTP-Patator,1,True
+1286477,BENIGN,1,False
+2416290,Heartbleed,1,True
+1273262,Infiltration,1,True
+371504,PortScan,1,True
+1367457,Web Attack - Brute Force,1,True
+2320422,BENIGN,1,False
+1422280,Web Attack - XSS,1,True
+543266,Bot,1,True
+150660,DDoS,1,True
+2460374,DoS GoldenEye,1,True
+1475712,BENIGN,1,False
+2100546,DoS Hulk,1,True
+1975867,DoS Slowhttptest,1,True
+1968430,DoS slowloris,1,True
+2416877,Heartbleed,1,True
+78489,BENIGN,1,False
+1268131,Infiltration,1,True
+382124,PortScan,1,True
+1402142,Web Attack - Brute Force,1,True
+1425512,Web Attack - XSS,1,True
+1581571,BENIGN,1,False
+542846,Bot,1,True
+95757,DDoS,1,True
+2467995,DoS GoldenEye,1,True
+1984656,DoS Hulk,1,True
+665838,BENIGN,1,False
+1980373,DoS Slowhttptest,1,True
+1962472,DoS slowloris,1,True
+2416789,Heartbleed,1,True
+1245679,Infiltration,1,True
+1228713,BENIGN,1,False
+322976,PortScan,1,True
+1364424,Web Attack - Brute Force,1,True
+1425917,Web Attack - XSS,1,True
+540750,Bot,1,True
+1509778,BENIGN,1,False
+135554,DDoS,1,True
+2488533,DoS GoldenEye,1,True
+2095163,DoS Hulk,1,True
+1979885,DoS Slowhttptest,1,True
+2161983,BENIGN,1,False
+1950269,DoS slowloris,1,True
+2416418,Heartbleed,1,True
+1283796,Infiltration,1,True
+342654,PortScan,1,True
+225987,BENIGN,1,False
+1390189,Web Attack - Brute Force,1,True
+1420321,Web Attack - XSS,1,True
+540543,Bot,1,True
+70353,DDoS,1,True
+2172649,BENIGN,1,False
+2363981,DoS GoldenEye,1,True
+1989728,DoS Hulk,1,True
+1980074,DoS Slowhttptest,1,True
+1974570,DoS slowloris,1,True
+735829,BENIGN,1,False
+1182755,Infiltration,1,True
+332909,PortScan,1,True
+1383389,Web Attack - Brute Force,1,True
+1416070,Web Attack - XSS,1,True
+2212222,BENIGN,1,False
+543501,Bot,1,True
+140517,DDoS,1,True
+2427089,DoS GoldenEye,1,True
+2015266,DoS Hulk,1,True
+1226681,BENIGN,1,False
+1975852,DoS Slowhttptest,1,True
+1962474,DoS slowloris,1,True
+1216827,Infiltration,1,True
+377841,PortScan,1,True
+1958470,BENIGN,1,False
+1395205,Web Attack - Brute Force,1,True
+1417743,Web Attack - XSS,1,True
+516935,Bot,1,True
+83667,DDoS,1,True
+1588119,BENIGN,1,False
+2358384,DoS GoldenEye,1,True
+2033943,DoS Hulk,1,True
+1980062,DoS Slowhttptest,1,True
+1938604,DoS slowloris,1,True
+2251275,BENIGN,1,False
+1288933,Infiltration,1,True
+427524,PortScan,1,True
+1366869,Web Attack - Brute Force,1,True
+1423013,Web Attack - XSS,1,True
+1973680,BENIGN,1,False
+543466,Bot,1,True
+58567,DDoS,1,True
+2449806,DoS GoldenEye,1,True
+2033145,DoS Hulk,1,True
+1579067,BENIGN,1,False
+1977682,DoS Slowhttptest,1,True
+1951128,DoS slowloris,1,True
+1258794,Infiltration,1,True
+407477,PortScan,1,True
+1232282,BENIGN,1,False
+1394332,Web Attack - Brute Force,1,True
+543294,Bot,1,True
+48216,DDoS,1,True
+2385746,DoS GoldenEye,1,True
+1642703,BENIGN,1,False
+2128447,DoS Hulk,1,True
+1978296,DoS Slowhttptest,1,True
+1974651,DoS slowloris,1,True
+1226802,Infiltration,1,True
+1955718,BENIGN,1,False
+322727,PortScan,1,True
+1400968,Web Attack - Brute Force,1,True
+504961,Bot,1,True
+53683,DDoS,1,True
+1768378,BENIGN,1,False
+2443273,DoS GoldenEye,1,True
+2117527,DoS Hulk,1,True
+1979158,DoS Slowhttptest,1,True
+1942767,DoS slowloris,1,True
+844817,BENIGN,1,False
+1188159,Infiltration,1,True
+392296,PortScan,1,True
+1390297,Web Attack - Brute Force,1,True
+540688,Bot,1,True
+694079,BENIGN,1,False
+167044,DDoS,1,True
+2368923,DoS GoldenEye,1,True
+2048916,DoS Hulk,1,True
+1977642,DoS Slowhttptest,1,True
+1545329,BENIGN,1,False
+1974902,DoS slowloris,1,True
+1230828,Infiltration,1,True
+387769,PortScan,1,True
+1401596,Web Attack - Brute Force,1,True
+128046,BENIGN,1,False
+519313,Bot,1,True
+115877,DDoS,1,True
+2397765,DoS GoldenEye,1,True
+2080404,DoS Hulk,1,True
+991926,BENIGN,1,False
+1977761,DoS Slowhttptest,1,True
+1962486,DoS slowloris,1,True
+1251387,Infiltration,1,True
+393301,PortScan,1,True
+1582375,BENIGN,1,False
+1377315,Web Attack - Brute Force,1,True
+526949,Bot,1,True
+46881,DDoS,1,True
+2432734,DoS GoldenEye,1,True
+1676680,BENIGN,1,False
+2096562,DoS Hulk,1,True
+1976384,DoS Slowhttptest,1,True
+1968558,DoS slowloris,1,True
+1292239,Infiltration,1,True
+583089,BENIGN,1,False
+337847,PortScan,1,True
+1383264,Web Attack - Brute Force,1,True
+532249,Bot,1,True
+76996,DDoS,1,True
+499777,BENIGN,1,False
+2356928,DoS GoldenEye,1,True
+2077620,DoS Hulk,1,True
+1978968,DoS Slowhttptest,1,True
+1949211,DoS slowloris,1,True
+669476,BENIGN,1,False
+1184029,Infiltration,1,True
+312891,PortScan,1,True
+1369367,Web Attack - Brute Force,1,True
+534475,Bot,1,True
+225070,BENIGN,1,False
+116512,DDoS,1,True
+2359292,DoS GoldenEye,1,True
+2020853,DoS Hulk,1,True
+1976754,DoS Slowhttptest,1,True
+2372656,BENIGN,1,False
+1963863,DoS slowloris,1,True
+372578,PortScan,1,True
+1387778,Web Attack - Brute Force,1,True
+535790,Bot,1,True
+2309423,BENIGN,1,False
+108973,DDoS,1,True
+2348323,DoS GoldenEye,1,True
+1984714,DoS Hulk,1,True
+1978974,DoS Slowhttptest,1,True
+1797036,BENIGN,1,False
+1940874,DoS slowloris,1,True
+352669,PortScan,1,True
+1372339,Web Attack - Brute Force,1,True
+543361,Bot,1,True
+1724274,BENIGN,1,False
+47150,DDoS,1,True
+2434064,DoS GoldenEye,1,True
+2013991,DoS Hulk,1,True
+1977117,DoS Slowhttptest,1,True
+855714,BENIGN,1,False
+1937634,DoS slowloris,1,True
+393355,PortScan,1,True
+1389216,Web Attack - Brute Force,1,True
+541204,Bot,1,True
+885613,BENIGN,1,False
+159923,DDoS,1,True
+2449765,DoS GoldenEye,1,True
+2011253,DoS Hulk,1,True
+1977788,DoS Slowhttptest,1,True
+2251635,BENIGN,1,False
+1962516,DoS slowloris,1,True
+336370,PortScan,1,True
+1391366,Web Attack - Brute Force,1,True
+524947,Bot,1,True
+1583890,BENIGN,1,False
+171518,DDoS,1,True
+2436852,DoS GoldenEye,1,True
+2121914,DoS Hulk,1,True
+1976865,DoS Slowhttptest,1,True
+1270885,BENIGN,1,False
+1948082,DoS slowloris,1,True
+319906,PortScan,1,True
+1379335,Web Attack - Brute Force,1,True
+528443,Bot,1,True
+31611,BENIGN,1,False
+87513,DDoS,1,True
+2474215,DoS GoldenEye,1,True
+2023926,DoS Hulk,1,True
+1976212,DoS Slowhttptest,1,True
+2172484,BENIGN,1,False
+1942686,DoS slowloris,1,True
+427719,PortScan,1,True
+1395820,Web Attack - Brute Force,1,True
+519785,Bot,1,True
+1896676,BENIGN,1,False
+53520,DDoS,1,True
+2177632,DoS GoldenEye,1,True
+2031189,DoS Hulk,1,True
+1975748,DoS Slowhttptest,1,True
+1880825,BENIGN,1,False
+1950053,DoS slowloris,1,True
+393322,PortScan,1,True
+1377113,Web Attack - Brute Force,1,True
+541209,Bot,1,True
+175425,BENIGN,1,False
+46826,DDoS,1,True
+2405135,DoS GoldenEye,1,True
+2086151,DoS Hulk,1,True
+1976226,DoS Slowhttptest,1,True
+111426,BENIGN,1,False
+1948472,DoS slowloris,1,True
+405809,PortScan,1,True
+1372231,Web Attack - Brute Force,1,True
+536597,Bot,1,True
+68668,BENIGN,1,False
+133061,DDoS,1,True
+2379241,DoS GoldenEye,1,True
+2086516,DoS Hulk,1,True
+1978529,DoS Slowhttptest,1,True
+715769,BENIGN,1,False
+1967282,DoS slowloris,1,True
+390299,PortScan,1,True
+1368218,Web Attack - Brute Force,1,True
+101459,DDoS,1,True
+935464,BENIGN,1,False
+2177854,DoS GoldenEye,1,True
+2037998,DoS Hulk,1,True
+1975879,DoS Slowhttptest,1,True
+1967124,DoS slowloris,1,True
+102839,BENIGN,1,False
+355908,PortScan,1,True
+1374827,Web Attack - Brute Force,1,True
+20217,DDoS,1,True
+2412340,DoS GoldenEye,1,True
+393795,BENIGN,1,False
+2040328,DoS Hulk,1,True
+1979573,DoS Slowhttptest,1,True
+1945245,DoS slowloris,1,True
+362600,PortScan,1,True
+41186,BENIGN,1,False
+1397162,Web Attack - Brute Force,1,True
+105019,DDoS,1,True
+2483878,DoS GoldenEye,1,True
+2031216,DoS Hulk,1,True
+94044,BENIGN,1,False
