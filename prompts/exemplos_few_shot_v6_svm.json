@@ -1,0 +1,93 @@
+{
+  "CAT-DoS": [
+    {
+      "flow_id_interno": 1958378,
+      "label_original": "DoS slowloris",
+      "texto_serializado": "Duração do fluxo: ~102.7 segundos\nPorta de destino: 80 | Protocolo: TCP\nPacotes enviados pelo cliente (Fwd): 14\nPacotes recebidos do servidor (Bwd): 3\nTaxa de pacotes recebidos: ~0 pacotes/s\nTamanho médio dos pacotes recebidos: 2 bytes\nFlags observadas: SYN=0, ACK=0, FIN=0, RST=0\nRazão de pacotes enviados/recebidos: 1:0",
+      "justificativa": "A longa duração (~103s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN.",
+      "sintetico": false
+    },
+    {
+      "flow_id_interno": 2095426,
+      "label_original": "DoS Hulk",
+      "texto_serializado": "Duração do fluxo: ~84.4 segundos\nPorta de destino: 80 | Protocolo: TCP\nPacotes enviados pelo cliente (Fwd): 7\nPacotes recebidos do servidor (Bwd): 7\nTaxa de pacotes recebidos: ~0 pacotes/s\nTamanho médio dos pacotes recebidos: 1656 bytes\nFlags observadas: SYN=0, ACK=1, FIN=0, RST=0\nRazão de pacotes enviados/recebidos: 1:1",
+      "justificativa": "Apesar do número relativamente baixo de pacotes que poderia confundir com um SCAN, o tamanho elevado do payload (1656 bytes) comprova tratar-se de Negação de Serviço, pois varreduras não carregam dados pesados.",
+      "sintetico": false
+    },
+    {
+      "flow_id_interno": 2102689,
+      "label_original": "DoS Hulk",
+      "texto_serializado": "Duração do fluxo: ~65.6 segundos\nPorta de destino: 80 | Protocolo: TCP\nPacotes enviados pelo cliente (Fwd): 6\nPacotes recebidos do servidor (Bwd): 4\nTaxa de pacotes recebidos: ~0 pacotes/s\nTamanho médio dos pacotes recebidos: 2899 bytes\nFlags observadas: SYN=0, ACK=0, FIN=1, RST=0\nRazão de pacotes enviados/recebidos: 1:1",
+      "justificativa": "O tamanho maciço dos pacotes (2899 bytes) atesta a intenção de degradação do serviço (DoS). Exclui-se imediatamente CAT-SCAN, que se caracteriza por pacotes mínimos (ex: 0 a 6 bytes).",
+      "sintetico": false
+    }
+  ],
+  "CAT-SCAN": [
+    {
+      "flow_id_interno": 346291,
+      "label_original": "PortScan",
+      "texto_serializado": "Duração do fluxo: ~36.8 segundos\nPorta de destino: 10024 | Protocolo: TCP\nPacotes enviados pelo cliente (Fwd): 2\nPacotes recebidos do servidor (Bwd): 2\nTaxa de pacotes recebidos: ~0 pacotes/s\nTamanho médio dos pacotes recebidos: 6 bytes\nFlags observadas: SYN=0, ACK=0, FIN=0, RST=0\nRazão de pacotes enviados/recebidos: 1:1",
+      "justificativa": "Troca mínima de pacotes extremamente pequenos (6 bytes) em porta alta (10024). A ausência total de payload de aplicação é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB.",
+      "sintetico": false
+    }
+  ],
+  "CAT-WEB": [
+    {
+      "flow_id_interno": 1367258,
+      "label_original": "Web Attack - Brute Force",
+      "texto_serializado": "Duração do fluxo: ~33.0 segundos\nPorta de destino: 80 | Protocolo: TCP\nPacotes enviados pelo cliente (Fwd): 203\nPacotes recebidos do servidor (Bwd): 104\nTaxa de pacotes recebidos: ~3 pacotes/s\nTamanho médio dos pacotes recebidos: 694 bytes\nFlags observadas: SYN=0, ACK=0, FIN=0, RST=0\nRazão de pacotes enviados/recebidos: 1:1",
+      "justificativa": "O alto volume de requisições concentrado na porta 80 com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web. O volume descarta varredura simples.",
+      "sintetico": false
+    }
+  ],
+  "CAT-INTRUSION": [
+    {
+      "flow_id_interno": 1182614,
+      "label_original": "Infiltration",
+      "texto_serializado": "Duração do fluxo: ~120.0 segundos\nPorta de destino: 444 | Protocolo: TCP\nPacotes enviados pelo cliente (Fwd): 2252\nPacotes recebidos do servidor (Bwd): 2250\nTaxa de pacotes recebidos: ~19 pacotes/s\nTamanho médio dos pacotes recebidos: 6 bytes\nFlags observadas: SYN=0, ACK=1, FIN=0, RST=0\nRazão de pacotes enviados/recebidos: 1:1",
+      "justificativa": "Fluxo persistente e discreto na porta atípica 444, com altíssima troca de pacotes minúsculos (6 bytes). O padrão indica canal de comando-e-controle após infiltração, muito distinto de tráfego legítimo.",
+      "sintetico": false
+    }
+  ],
+  "CAT-BOTNET": [
+    {
+      "flow_id_interno": 524726,
+      "label_original": "Bot",
+      "texto_serializado": "Duração do fluxo: ~0.2 segundos\nPorta de destino: 8080 | Protocolo: TCP\nPacotes enviados pelo cliente (Fwd): 15\nPacotes recebidos do servidor (Bwd): 17\nTaxa de pacotes recebidos: ~69 pacotes/s\nTamanho médio dos pacotes recebidos: 13 bytes\nFlags observadas: SYN=0, ACK=0, FIN=0, RST=0\nRazão de pacotes enviados/recebidos: 1:1",
+      "justificativa": "Rajada curta e intensa (69 pacotes/s) em porta alternativa (8080). A presença de assimetria e a porta atípica distinguem este fluxo malicioso (beaconing) de uma simples consulta DNS ou telemetria benigna.",
+      "sintetico": false
+    }
+  ],
+  "CAT-INDETERMINADO": [
+    {
+      "flow_id_interno": null,
+      "label_original": "BENIGN (Exemplo Sintético Curto - Vacina Lógica)",
+      "texto_serializado": "Duração do fluxo: ~0.1 segundos\nPorta de destino: 443 | Protocolo: TCP\nPacotes enviados pelo cliente (Fwd): 2\nPacotes recebidos do servidor (Bwd): 2\nTaxa de pacotes recebidos: ~20 pacotes/s\nTamanho médio dos pacotes recebidos: 120 bytes\nFlags observadas: SYN=1, ACK=1, FIN=1, RST=0\nRazão de pacotes enviados/recebidos: 1:1",
+      "justificativa": "Embora o fluxo seja extremamente curto (0.1s), a simetria de poucos pacotes em porta padrão de infraestrutura (443/HTTPS) indica apenas falha de conexão ou telemetria benigna. Não classifique tráfego padrão curto como BOTNET.",
+      "sintetico": true
+    },
+    {
+      "flow_id_interno": 1757350,
+      "label_original": "BENIGN",
+      "texto_serializado": "Duração do fluxo: ~117.8 segundos\nPorta de destino: 53 | Protocolo: não-TCP (provavelmente UDP)\nPacotes enviados pelo cliente (Fwd): 2\nPacotes recebidos do servidor (Bwd): 2\nTaxa de pacotes recebidos: ~0 pacotes/s\nTamanho médio dos pacotes recebidos: 97 bytes\nFlags observadas: SYN=0, ACK=0, FIN=0, RST=0\nRazão de pacotes enviados/recebidos: 1:1",
+      "justificativa": "Troca perfeitamente simétrica em porta de serviço padrão (53/DNS) sem qualquer repetição anômala. Falso positivo do modelo estatístico, trata-se de tráfego inofensivo.",
+      "sintetico": false
+    },
+    {
+      "flow_id_interno": 546973,
+      "label_original": "BENIGN",
+      "texto_serializado": "Duração do fluxo: ~97.4 segundos\nPorta de destino: 443 | Protocolo: TCP\nPacotes enviados pelo cliente (Fwd): 67\nPacotes recebidos do servidor (Bwd): 55\nTaxa de pacotes recebidos: ~1 pacotes/s\nTamanho médio dos pacotes recebidos: 738 bytes\nFlags observadas: SYN=1, ACK=1, FIN=0, RST=0\nRazão de pacotes enviados/recebidos: 1:1",
+      "justificativa": "Comportamento esperado para uma navegação web legítima (HTTPS na porta 443). O tamanho dos pacotes e a duração não configuram ataque Web nem Botnet.",
+      "sintetico": false
+    }
+  ],
+  "CAT-BRUTE": [
+    {
+      "flow_id_interno": null,
+      "label_original": "SINTÉTICO (dado real insuficiente)",
+      "texto_serializado": "Duração do fluxo: ~45.0 segundos\nPorta de destino: 22 | Protocolo: TCP\nPacotes enviados pelo cliente (Fwd): 340\nPacotes recebidos do servidor (Bwd): 340\nTaxa de pacotes recebidos: ~8 pacotes/s\nTamanho médio dos pacotes recebidos: 60 bytes\nFlags observadas: SYN=1, ACK=1, FIN=0, RST=1\nRazão de pacotes enviados/recebidos: 1:1",
+      "justificativa": "O alto volume de pacotes em porta de autenticação administrativa (22/SSH) associado a flags de erro (RST) caracteriza repetição automatizada de login (Força Bruta).",
+      "sintetico": true
+    }
+  ]
+}

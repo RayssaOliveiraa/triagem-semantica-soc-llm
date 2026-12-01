@@ -1,0 +1,11 @@
+# Gerado a partir do ambiente usado na dissertação.
+# Para fixar as versões exatas da sua máquina:  pip freeze > requirements.txt
+
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+scipy>=1.11
+statsmodels>=0.14      # teste de McNemar com correção de continuidade
+matplotlib>=3.8        # figuras
+requests>=2.31         # chamadas ao Ollama (Estágio 4)
+jupyter>=1.0
