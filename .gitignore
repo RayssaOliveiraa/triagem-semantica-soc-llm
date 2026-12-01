@@ -1,0 +1,38 @@
+# ---- dados: nunca versionar ----
+dados/*.csv
+dados/*.parquet
+dados/MachineLearningCVE/
+dados/TrafficLabelling/
+*.pcap
+
+# ---- partições e matrizes intermediárias (regeneráveis) ----
+X_train*.csv
+X_val*.csv
+X_test*.csv
+y_train*.csv
+y_val*.csv
+y_test*.csv
+id_*.csv
+raw_reference.csv
+
+# ---- modelos treinados (grandes; gere com os notebooks) ----
+*.pkl
+*.joblib
+
+# ---- checkpoints do Estágio 4 ----
+checkpoint_*.json
+
+# ---- ambiente ----
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env
+
+# ---- editores ----
+.vscode/
+.idea/
