@@ -1,6 +1,5 @@
 """
-Gerar o Quadro "de um fluxo real, do CSV ao prompt" para a Seção 3.3 do TCC
-TCC: Detecção e Triagem Semântica Automatizada de Anomalias em Redes para SOCs
+Gerar o Quadro "de um fluxo real, do CSV ao prompt" 
 
 O QUE ISSO FAZ:
 Pega UM flow_id específico (por padrão, 543369 -- Bot, já processado no seu
