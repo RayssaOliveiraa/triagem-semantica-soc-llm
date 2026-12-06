@@ -1,4 +1,3 @@
-procurando a partir de: /home/claude/rayssaoliveiraa/triagem-semantica-soc-llm
 
   Mais de um arquivo serve como resultado do if:
     1. resultados/v6_principal/resultados_prompts_final_300_if_F_v6_sem_cot_20261005_2223.json
