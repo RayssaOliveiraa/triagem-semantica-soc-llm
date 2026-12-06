@@ -1,0 +1,151 @@
+flow_id_interno,label_verdadeiro,categoria_esperada_gabarito,categoria_prevista_llm,acertou,n_rodadas_php,tempo_total_segundos,justificativa_final
+2416629,Heartbleed,CAT-INTRUSION,CAT-INTRUSION,True,1,3.67,"CAT-INTRUSION
+
+Justificativa: O fluxo apresenta uma duração máxima (~119.3s) com um volume alto de pacotes trocados (2801 enviados e 2069 recebidos), porém de tamanho médio considerável (3808 bytes), o que sugere uma comunicação persistente e discreta, diferente de uma transferência volumosa de dados, consistente com um canal de comando-e-controle mantido após uma infiltração bem-sucedida."
+1185577,Infiltration,CAT-INTRUSION,CAT-INTRUSION,True,1,4.11,"CAT-INTRUSION
+
+Justificativa: O fluxo apresenta uma duração máxima (~116.4s) com um volume alto de pacotes trocados (504 em cada direção), porém de tamanho muito pequeno (6 bytes), o que é consistente com um canal de comando-e-controle mantido após uma infiltração bem-sucedida."
+375111,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.95,"CAT-SCAN
+
+Justificativa: Troca simétrica e mínima de pacotes muito pequenos (6 bytes) em uma porta não convencional (9878) -- típico de uma sondagem pontual de disponibilidade de porta, sem estabelecimento de uma sessão de aplicação real."
+1400697,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.99,"CAT-WEB
+
+Justificativa: O fluxo apresenta características típicas de ataques a aplicação web, como volume alto de requisições concentradas em porta web (80), com 203 pacotes enviados pelo cliente e respostas de tamanho considerável (694 bytes), compatível com páginas HTML de erro ou login."
+1506754,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,4.46,"CAT-INDETERMINADO
+
+Justificativa: O fluxo tem uma duração curta (~7s) e uma taxa de pacotes recebidos baixa (~2 pacotes/s), com um tamanho médio dos pacotes recebidos razoável (465 bytes). Não há evidências de volumetria anômala, repetição de pacotes ou padrões maliciosos conhecidos, tornando difícil classificar este fluxo em uma das categorias de ataques maliciosos."
+1424567,Web Attack - XSS,CAT-WEB,CAT-WEB,True,1,4.02,"CAT-WEB
+
+Justificativa: O fluxo apresenta características típicas de ataques a aplicação web, como volume alto de requisições concentradas em porta web (80), com 203 pacotes enviados pelo cliente e respostas de tamanho considerável (1748 bytes), compatível com páginas HTML de erro ou login."
+526820,Bot,CAT-BOTNET,CAT-BOTNET,True,1,4.23,"CAT-BOTNET
+
+Justificativa: Rajada extremamente curta (0,1s) porém intensa (taxa de ~594 pacotes/s) em porta de aplicação alternativa (8080), com pacotes pequenos e uniformes -- padrão de beaconing automatizado, típico da comunicação periódica entre um host comprometido e seu servidor de comando (C2)."
+190029,DDoS,CAT-DoS,CAT-INDETERMINADO,False,1,4.07,"CAT-INDETERMINADO
+
+Justificativa: O fluxo é extremamente curto (~1s), com um número limitado de pacotes trocados (3 enviados e 6 recebidos) e tamanho médio dos pacotes recebidos relativamente grande (1934 bytes), mas sem evidências de padrões maliciosos conhecidos."
+2410969,DoS GoldenEye,CAT-DoS,CAT-WEB,False,1,4.04,"CAT-WEB
+
+Justificativa: O fluxo tem uma duração curta (~8.6s), mas envia 8 pacotes para a porta 80 (padrão de porta web) e recebe 6 respostas de tamanho considerável (1939 bytes), o que é compatível com requisições de aplicação web."
+1225377,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,4.2,"CAT-INDETERMINADO
+
+Justificativa: O fluxo apresenta uma troca simétrica de pacotes, com um número moderado de pacotes trocados (32 enviados e 43 recebidos) e tamanho médio dos pacotes recebidos de 1477 bytes, mas não há evidências de comportamento malicioso típico de ataques conhecidos."
+1996209,DoS Hulk,CAT-DoS,CAT-SCAN,False,1,4.34,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca simétrica e mínima de pacotes em uma porta convencional (80), com tamanho médio dos pacotes recebidos considerável (1932 bytes), mas sem evidência de volumetria ou repetição anômala. Isso é consistente com uma sondagem pontual de disponibilidade de porta, típica de uma varredura de rede."
+1975367,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,4.35,"CAT-DoS
+
+Justificativa: Fluxo de longa duração (~109.3s) com pouquíssimos pacotes trocados e resposta do servidor quase nula (apenas 3 pacotes de 0 bytes) -- consistente com o padrão do Slowloris, que mantém conexões HTTP abertas enviando cabeçalhos incompletos lentamente para esgotar o pool de conexões do servidor."
+1962444,DoS slowloris,CAT-DoS,CAT-DoS,True,1,4.85,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração de ~102.6 segundos, com apenas 14 pacotes enviados pelo cliente e 3 pacotes recebidos do servidor, com uma taxa de pacotes recebidos quase nula (~0 pacotes/s) e tamanho médio dos pacotes recebidos de apenas 2 bytes. Essas características são consistentes com o padrão de Slowloris, que visa esgotar o pool de conexões do servidor enviando cabeçalhos incompletos lentamente."
+2416606,Heartbleed,CAT-INTRUSION,CAT-INTRUSION,True,1,4.23,"CAT-INTRUSION
+
+Justificativa: O fluxo apresenta uma duração máxima (~119.3s) com um volume alto de pacotes trocados (mais de 2.700 em cada direção), porém de tamanho considerável (3768 bytes), o que é consistente com um canal de comando-e-controle mantido após uma infiltração bem-sucedida."
+1358208,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,4.03,"CAT-INDETERMINADO
+
+Justificativa: O fluxo apresenta uma troca simétrica e pontual de poucos pacotes (25/22) em porta de serviço padrão (443/HTTPS), sem qualquer sinal de volumetria ou repetição anômala, consistente com uma conexão legítima de aplicação web."
+1173821,Infiltration,CAT-INTRUSION,CAT-INTRUSION,True,1,4.55,"CAT-INTRUSION
+
+Justificativa: O fluxo apresenta uma duração máxima de 120 segundos, com um volume altíssimo de pacotes trocados (mais de 5.500 em cada direção), porém de tamanho muito pequeno (6 bytes) -- um padrão de comunicação persistente e discreta, diferente de uma transferência volumosa de dados, consistente com um canal de comando-e-controle mantido após uma infiltração bem-sucedida."
+277275,PortScan,CAT-SCAN,CAT-INDETERMINADO,False,1,3.87,"CAT-INDETERMINADO
+
+Justificativa: O fluxo é muito curto (~6s) e não há evidências de comportamento malicioso típico de ataques conhecidos, como volume alto de pacotes, tentativas de login repetidas ou exploração de vulnerabilidade."
+1375339,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.98,"CAT-WEB
+
+Justificativa: O fluxo apresenta características típicas de ataques a aplicação web, como volume alto de requisições concentradas em porta web (80), com 203 pacotes enviados pelo cliente e respostas de tamanho considerável (694 bytes), compatível com páginas HTML de erro ou login."
+1423800,Web Attack - XSS,CAT-WEB,CAT-WEB,True,1,4.02,"CAT-WEB
+
+Justificativa: O fluxo apresenta características típicas de ataques a aplicação web, como volume alto de requisições concentradas em porta web (80), com 204 pacotes enviados pelo cliente e respostas de tamanho considerável (1748 bytes), compatível com páginas HTML de erro ou login."
+804752,BENIGN,CAT-INDETERMINADO,CAT-WEB,False,1,4.12,"CAT-WEB
+
+Justificativa: O fluxo apresenta características típicas de ataques a aplicação web, como volume alto de requisições concentradas em porta web (443), com pacotes enviados e recebidos em uma razão de 1:1, e tamanho médio dos pacotes recebidos compatível com páginas HTML de erro ou login."
+543507,Bot,CAT-BOTNET,CAT-BOTNET,True,1,4.23,"CAT-BOTNET
+
+Justificativa: Rajada extremamente curta (0,1s) porém intensa (taxa de ~690 pacotes/s) em porta de aplicação alternativa (8080), com pacotes pequenos e uniformes -- padrão de beaconing automatizado, típico da comunicação periódica entre um host comprometido e seu servidor de comando (C2)."
+44250,DDoS,CAT-DoS,CAT-INDETERMINADO,False,1,3.99,"CAT-INDETERMINADO
+
+Justificativa: O fluxo é extremamente curto (~0.0 segundos), com apenas 3 pacotes enviados e 4 recebidos, e uma taxa de pacotes recebidos muito alta (~102 pacotes/s), o que não é consistente com nenhum padrão malicioso conhecido."
+2429246,DoS GoldenEye,CAT-DoS,CAT-INDETERMINADO,False,1,3.91,"CAT-INDETERMINADO
+
+Justificativa: O fluxo tem uma duração curta (~12s) e troca simétrica de pacotes pequenos (5 enviados e 4 recebidos), sem evidências de volumetria anômala ou repetição de pacotes maliciosos."
+2032044,DoS Hulk,CAT-DoS,CAT-SCAN,False,1,3.89,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca simétrica e mínima de pacotes pequenos em uma porta convencional (80), sem estabelecimento de uma sessão de aplicação real, consistente com uma sondagem pontual de disponibilidade de porta."
+1426187,BENIGN,CAT-INDETERMINADO,CAT-INTRUSION,False,1,4.5,"CAT-INTRUSION
+
+Justificativa: O fluxo apresenta uma duração de ~119.9 segundos, com um volume alto de pacotes trocados (343 enviados e 455 recebidos), porém de tamanho médio considerável (2049 bytes), o que sugere uma comunicação persistente e discreta, diferente de uma transferência volumosa de dados, consistente com um canal de comando-e-controle mantido após uma infiltração bem-sucedida."
+1976778,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,4.32,"CAT-DoS
+
+Justificativa: Fluxo de longa duração (~110s) com pouquíssimos pacotes trocados e resposta do servidor quase nula (apenas 3 pacotes de 0 bytes) -- consistente com o padrão do Slowloris, que mantém conexões HTTP abertas enviando cabeçalhos incompletos lentamente para esgotar o pool de conexões do servidor."
+1967321,DoS slowloris,CAT-DoS,CAT-DoS,True,1,4.67,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração de ~103.6 segundos, com apenas 15 pacotes enviados pelo cliente e 3 pacotes recebidos do servidor, com uma taxa de pacotes recebidos de ~0 pacotes/s e tamanho médio de 2 bytes. Essas características são consistentes com o padrão de Slowloris, que visa esgotar o pool de conexões do servidor enviando cabeçalhos incompletos lentamente."
+2416361,Heartbleed,CAT-INTRUSION,CAT-INTRUSION,True,1,4.53,"CAT-INTRUSION
+
+Justificativa: O fluxo apresenta uma duração máxima (~119.3s) com um volume alto de pacotes trocados (mais de 2.700 em cada direção), porém de tamanho considerável (3699 bytes) -- um padrão de comunicação persistente e discreta, diferente de uma transferência volumosa de dados, consistente com um canal de comando-e-controle mantido após uma infiltração bem-sucedida."
+1176097,Infiltration,CAT-INTRUSION,CAT-INTRUSION,True,1,4.55,"CAT-INTRUSION
+
+Justificativa: O fluxo apresenta uma duração máxima de 120 segundos, com um volume altíssimo de pacotes trocados (mais de 3.300 em cada direção), porém de tamanho muito pequeno (6 bytes) -- um padrão de comunicação persistente e discreta, diferente de uma transferência volumosa de dados, consistente com um canal de comando-e-controle mantido após uma infiltração bem-sucedida."
+606594,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.86,"CAT-INDETERMINADO
+
+Justificativa: O fluxo apresenta uma troca simétrica e pontual de pacotes, sem evidência de volumetria ou repetição anômala, e não se encaixa claramente em nenhum padrão malicioso conhecido."
+276277,PortScan,CAT-SCAN,CAT-BOTNET,False,1,4.41,"CAT-BOTNET
+
+Justificativa: Rajada extremamente curta (0,1s) porém intensa (taxa de ~62 pacotes/s) em porta de aplicação convencional (80), com pacotes de tamanho considerável (1932 bytes) e respostas do servidor duplicadas -- padrão de beaconing automatizado, típico da comunicação periódica entre um host comprometido e seu servidor de comando (C2)."
+1366689,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.99,"CAT-WEB
+
+Justificativa: O fluxo apresenta características típicas de ataque a aplicação web, como volume alto de requisições concentradas em porta web (80), com 83 pacotes enviados pelo cliente e respostas de tamanho considerável (860 bytes), compatível com páginas HTML de erro ou login."
+1427554,Web Attack - XSS,CAT-WEB,CAT-WEB,True,1,4.03,"CAT-WEB
+
+Justificativa: O fluxo apresenta características típicas de ataques a aplicação web, como volume alto de requisições concentradas em porta web (80), com 204 pacotes enviados pelo cliente e respostas de tamanho considerável (1766 bytes), compatível com páginas HTML de erro ou login."
+540896,Bot,CAT-BOTNET,CAT-BOTNET,True,1,4.23,"CAT-BOTNET
+
+Justificativa: Rajada extremamente curta (0,1s) porém intensa (taxa de ~604 pacotes/s) em porta de aplicação alternativa (8080), com pacotes pequenos e uniformes -- padrão de beaconing automatizado, típico da comunicação periódica entre um host comprometido e seu servidor de comando (C2)."
+722817,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,4.09,"CAT-INDETERMINADO
+
+Justificativa: O fluxo apresenta uma troca simétrica e pontual de pacotes, com uma razão de pacotes enviados/recebidos de 1:1, mas não há evidências de volumetria anômala, repetição de pacotes ou características típicas de ataques maliciosos conhecidos."
+53872,DDoS,CAT-DoS,CAT-BOTNET,False,1,4.2,"CAT-BOTNET
+
+Justificativa: Rajada extremamente curta (0,0s) porém intensa (taxa de ~145 pacotes/s) em porta de aplicação padrão (80), com pacotes grandes e uniformes -- padrão de beaconing automatizado, típico da comunicação periódica entre um host comprometido e seu servidor de comando (C2)."
+2386876,DoS GoldenEye,CAT-DoS,CAT-SCAN,False,1,3.96,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca simétrica e mínima de pacotes muito pequenos (6 bytes) em uma porta convencional (80) -- típico de uma sondagem pontual de disponibilidade de porta, sem estabelecimento de uma sessão de aplicação real."
+1991127,DoS Hulk,CAT-DoS,CAT-BOTNET,False,1,4.53,"CAT-BOTNET
+
+Justificativa: Rajada extremamente curta (0,0s) porém intensa (taxa de ~412 pacotes/s) em porta de aplicação convencional (80), com pacotes de tamanho considerável (1932 bytes) e respostas do servidor duplicadas em relação aos pacotes enviados pelo cliente -- padrão de beaconing automatizado, típico da comunicação periódica entre um host comprometido e seu servidor de comando (C2)."
+1980022,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,4.5,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: Fluxo de longa duração (~63.1s) com pouquíssimos pacotes trocados e resposta do servidor quase nula (apenas 0 pacotes de 0 bytes) -- consistente com o padrão do Slowloris, que mantém conexões HTTP abertas enviando cabeçalhos incompletos lentamente para esgotar o pool de conexões do servidor."
+2199284,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,5.61,"CAT-INDETERMINADO
+
+Justificativa: O fluxo apresenta uma razão de pacotes recebidos maior que enviados (1:2), o que sugere uma resposta do servidor mais intensa do que a solicitação do cliente. No entanto, a duração do fluxo é longa (~116s) e a taxa de pacotes recebidos é baixa (~1 pac/s), o que não é típico de ataques maliciosos conhecidos. Além disso, a presença de pacotes recebidos com tamanho médio de 1167 bytes sugere uma comunicação de dados, mas a falta de evidências de volumetria ou repetição anômala não permite classificar como CAT-DoS, CAT-SCAN, CAT-BRUTE, CAT-WEB ou CAT-INTRUSION."
+1970470,DoS slowloris,CAT-DoS,CAT-SCAN,False,1,3.98,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca simétrica e mínima de pacotes muito pequenos (0 bytes) em uma porta convencional (80) -- típico de uma sondagem pontual de disponibilidade de porta, sem estabelecimento de uma sessão de aplicação real."
+1179022,Infiltration,CAT-INTRUSION,CAT-INTRUSION,True,1,4.56,"CAT-INTRUSION
+
+Justificativa: O fluxo apresenta uma duração máxima (~118.6s) com um volume altíssimo de pacotes trocados (mais de 3.700 em cada direção), porém de tamanho muito pequeno (6 bytes) -- um padrão de comunicação persistente e discreta, diferente de uma transferência volumosa de dados, consistente com um canal de comando-e-controle mantido após uma infiltração bem-sucedida."
+361295,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.99,"CAT-SCAN
+
+Justificativa: Troca simétrica e mínima de pacotes muito pequenos (6 bytes) em uma porta alta e não convencional (1033) -- típico de uma sondagem pontual de disponibilidade de porta, sem estabelecimento de uma sessão de aplicação real."
+1398963,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.98,"CAT-WEB
+
+Justificativa: O fluxo apresenta características típicas de ataques a aplicação web, como volume alto de requisições concentradas em porta web (80), com 203 pacotes enviados pelo cliente e respostas de tamanho considerável (694 bytes), compatível com páginas HTML de erro ou login."
+1222460,BENIGN,CAT-INDETERMINADO,CAT-SCAN,False,1,4.0,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca simétrica de pacotes pequenos (1 byte) em uma porta não convencional (135), com um número limitado de pacotes trocados, indicando uma varredura de porta pontual, típica de uma sondagem de rede."
+1421226,Web Attack - XSS,CAT-WEB,CAT-WEB,True,1,4.03,"CAT-WEB
+
+Justificativa: O fluxo apresenta características típicas de ataques a aplicação web, como volume alto de requisições concentradas em porta web (80), com 203 pacotes enviados pelo cliente e respostas de tamanho considerável (1748 bytes), compatível com páginas HTML de erro ou login."
+543479,Bot,CAT-BOTNET,CAT-BOTNET,True,1,4.24,"CAT-BOTNET
+
+Justificativa: Rajada extremamente curta (0,1s) porém intensa (taxa de ~267 pacotes/s) em porta de aplicação alternativa (8080), com pacotes pequenos e uniformes -- padrão de beaconing automatizado, típico da comunicação periódica entre um host comprometido e seu servidor de comando (C2)."
+71624,DDoS,CAT-DoS,CAT-BOTNET,False,1,4.16,"CAT-BOTNET
+
+Justificativa: Rajada extremamente curta (0,0s) porém intensa (taxa de ~135 pacotes/s) em porta de aplicação padrão (80), com pacotes grandes e uniformes -- padrão de beaconing automatizado, típico da comunicação periódica entre um host comprometido e seu servidor de comando (C2)."
+2369807,DoS GoldenEye,CAT-DoS,CAT-WEB,False,1,3.91,"CAT-WEB
+
+Justificativa: O fluxo tem uma duração curta (~11.1s), mas envia 9 pacotes pelo cliente e recebe 8 respostas do servidor, com tamanho médio de 1454 bytes, compatível com requisições HTTP de tamanho considerável."
+2083592,BENIGN,CAT-INDETERMINADO,CAT-SCAN,False,1,3.94,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca simétrica e mínima de pacotes pequenos em uma porta não convencional (35034), sem estabelecimento de uma sessão de aplicação real, consistente com uma sondagem pontual de disponibilidade de porta."

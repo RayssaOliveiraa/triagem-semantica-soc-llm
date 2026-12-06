@@ -1,0 +1,309 @@
+{
+  "experimento": "F_v6_sem_cot",
+  "config": {
+    "fewshot_just": "original",
+    "definicoes": "original",
+    "php": "off"
+  },
+  "modelo": "llama3.1:8b",
+  "temperature": 0.0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "prompts": "sem_porta/prompts_final_300_svm_sem_porta.json",
+  "few_shot": "sem_porta/exemplos_few_shot_v6_svm_sem_porta.json",
+  "excluidos_de": null,
+  "final": {
+    "n": 300,
+    "acertos": 181,
+    "acuracia": 0.6033,
+    "ic95": [
+      0.547,
+      0.657
+    ],
+    "macro_f1": 0.4137,
+    "por_classe": {
+      "CAT-DoS": {
+        "suporte": 133,
+        "tp": 100,
+        "fp": 15,
+        "fn": 33,
+        "precisao": 0.87,
+        "recall": 0.752,
+        "f1": 0.806
+      },
+      "CAT-SCAN": {
+        "suporte": 26,
+        "tp": 2,
+        "fp": 47,
+        "fn": 24,
+        "precisao": 0.041,
+        "recall": 0.077,
+        "f1": 0.053
+      },
+      "CAT-BRUTE": {
+        "suporte": 3,
+        "tp": 0,
+        "fp": 2,
+        "fn": 3,
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "CAT-WEB": {
+        "suporte": 34,
+        "tp": 31,
+        "fp": 5,
+        "fn": 3,
+        "precisao": 0.861,
+        "recall": 0.912,
+        "f1": 0.886
+      },
+      "CAT-INTRUSION": {
+        "suporte": 20,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20,
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "CAT-BOTNET": {
+        "suporte": 24,
+        "tp": 22,
+        "fp": 15,
+        "fn": 2,
+        "precisao": 0.595,
+        "recall": 0.917,
+        "f1": 0.721
+      },
+      "CAT-INDETERMINADO": {
+        "suporte": 60,
+        "tp": 26,
+        "fp": 35,
+        "fn": 34,
+        "precisao": 0.426,
+        "recall": 0.433,
+        "f1": 0.43
+      }
+    },
+    "matriz": {
+      "CAT-DoS": {
+        "CAT-DoS": 100,
+        "CAT-SCAN": 21,
+        "CAT-BRUTE": 0,
+        "CAT-WEB": 0,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 2,
+        "CAT-INDETERMINADO": 10,
+        "NENHUMA": 0
+      },
+      "CAT-SCAN": {
+        "CAT-DoS": 0,
+        "CAT-SCAN": 2,
+        "CAT-BRUTE": 0,
+        "CAT-WEB": 0,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 3,
+        "CAT-INDETERMINADO": 21,
+        "NENHUMA": 0
+      },
+      "CAT-BRUTE": {
+        "CAT-DoS": 0,
+        "CAT-SCAN": 0,
+        "CAT-BRUTE": 0,
+        "CAT-WEB": 0,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 1,
+        "CAT-INDETERMINADO": 2,
+        "NENHUMA": 0
+      },
+      "CAT-WEB": {
+        "CAT-DoS": 3,
+        "CAT-SCAN": 0,
+        "CAT-BRUTE": 0,
+        "CAT-WEB": 31,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 0,
+        "CAT-INDETERMINADO": 0,
+        "NENHUMA": 0
+      },
+      "CAT-INTRUSION": {
+        "CAT-DoS": 3,
+        "CAT-SCAN": 13,
+        "CAT-BRUTE": 1,
+        "CAT-WEB": 2,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 1,
+        "CAT-INDETERMINADO": 0,
+        "NENHUMA": 0
+      },
+      "CAT-BOTNET": {
+        "CAT-DoS": 0,
+        "CAT-SCAN": 0,
+        "CAT-BRUTE": 0,
+        "CAT-WEB": 0,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 22,
+        "CAT-INDETERMINADO": 2,
+        "NENHUMA": 0
+      },
+      "CAT-INDETERMINADO": {
+        "CAT-DoS": 9,
+        "CAT-SCAN": 13,
+        "CAT-BRUTE": 1,
+        "CAT-WEB": 3,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 8,
+        "CAT-INDETERMINADO": 26,
+        "NENHUMA": 0
+      }
+    }
+  },
+  "rodada1": {
+    "n": 300,
+    "acertos": 181,
+    "acuracia": 0.6033,
+    "ic95": [
+      0.547,
+      0.657
+    ],
+    "macro_f1": 0.4137,
+    "por_classe": {
+      "CAT-DoS": {
+        "suporte": 133,
+        "tp": 100,
+        "fp": 15,
+        "fn": 33,
+        "precisao": 0.87,
+        "recall": 0.752,
+        "f1": 0.806
+      },
+      "CAT-SCAN": {
+        "suporte": 26,
+        "tp": 2,
+        "fp": 47,
+        "fn": 24,
+        "precisao": 0.041,
+        "recall": 0.077,
+        "f1": 0.053
+      },
+      "CAT-BRUTE": {
+        "suporte": 3,
+        "tp": 0,
+        "fp": 2,
+        "fn": 3,
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "CAT-WEB": {
+        "suporte": 34,
+        "tp": 31,
+        "fp": 5,
+        "fn": 3,
+        "precisao": 0.861,
+        "recall": 0.912,
+        "f1": 0.886
+      },
+      "CAT-INTRUSION": {
+        "suporte": 20,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20,
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "CAT-BOTNET": {
+        "suporte": 24,
+        "tp": 22,
+        "fp": 15,
+        "fn": 2,
+        "precisao": 0.595,
+        "recall": 0.917,
+        "f1": 0.721
+      },
+      "CAT-INDETERMINADO": {
+        "suporte": 60,
+        "tp": 26,
+        "fp": 35,
+        "fn": 34,
+        "precisao": 0.426,
+        "recall": 0.433,
+        "f1": 0.43
+      }
+    },
+    "matriz": {
+      "CAT-DoS": {
+        "CAT-DoS": 100,
+        "CAT-SCAN": 21,
+        "CAT-BRUTE": 0,
+        "CAT-WEB": 0,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 2,
+        "CAT-INDETERMINADO": 10,
+        "NENHUMA": 0
+      },
+      "CAT-SCAN": {
+        "CAT-DoS": 0,
+        "CAT-SCAN": 2,
+        "CAT-BRUTE": 0,
+        "CAT-WEB": 0,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 3,
+        "CAT-INDETERMINADO": 21,
+        "NENHUMA": 0
+      },
+      "CAT-BRUTE": {
+        "CAT-DoS": 0,
+        "CAT-SCAN": 0,
+        "CAT-BRUTE": 0,
+        "CAT-WEB": 0,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 1,
+        "CAT-INDETERMINADO": 2,
+        "NENHUMA": 0
+      },
+      "CAT-WEB": {
+        "CAT-DoS": 3,
+        "CAT-SCAN": 0,
+        "CAT-BRUTE": 0,
+        "CAT-WEB": 31,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 0,
+        "CAT-INDETERMINADO": 0,
+        "NENHUMA": 0
+      },
+      "CAT-INTRUSION": {
+        "CAT-DoS": 3,
+        "CAT-SCAN": 13,
+        "CAT-BRUTE": 1,
+        "CAT-WEB": 2,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 1,
+        "CAT-INDETERMINADO": 0,
+        "NENHUMA": 0
+      },
+      "CAT-BOTNET": {
+        "CAT-DoS": 0,
+        "CAT-SCAN": 0,
+        "CAT-BRUTE": 0,
+        "CAT-WEB": 0,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 22,
+        "CAT-INDETERMINADO": 2,
+        "NENHUMA": 0
+      },
+      "CAT-INDETERMINADO": {
+        "CAT-DoS": 9,
+        "CAT-SCAN": 13,
+        "CAT-BRUTE": 1,
+        "CAT-WEB": 3,
+        "CAT-INTRUSION": 0,
+        "CAT-BOTNET": 8,
+        "CAT-INDETERMINADO": 26,
+        "NENHUMA": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,901 @@
+flow_id_interno,label_verdadeiro,categoria_esperada_gabarito,categoria_prevista_llm,acertou,n_rodadas_php,tempo_total_segundos,justificativa_final
+543266,Bot,CAT-BOTNET,CAT-BOTNET,True,1,2.91,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~323 pacotes/s) e a assimetria entre os sentidos (24 enviados vs 28 recebidos) indicam atividade maliciosa característica de um botnet."
+43921,DDoS,CAT-DoS,CAT-DoS,True,1,3.83,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto (~0.2s), mas a razão de pacotes recebidos (5) é quase o dobro dos enviados (3), indicando uma possível tentativa de esgotar recursos do servidor."
+2359206,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.97,"CAT-DoS
+
+Justificativa: O tamanho elevado dos pacotes (1662 bytes) e a baixa taxa de pacotes recebidos (~1 pacotes/s) indicam que o fluxo visa esgotar recursos do servidor, caracterizando uma Negação de Serviço (DoS)."
+2056678,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.78,"CAT-DoS
+
+Justificativa: O tamanho elevado dos pacotes (1932 bytes) e a resposta quase nula do servidor indicam esgotamento de recursos via ataque lento (Slowloris)."
+50476,BENIGN,CAT-INDETERMINADO,CAT-SCAN,False,1,3.69,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca de pacotes mínimos (7 bytes) com uma razão de pacotes enviados/recebidos de 1:2, indicando varredura de portas ou serviços."
+1977823,DoS Slowhttptest,CAT-DoS,CAT-SCAN,False,1,3.84,"CAT-SCAN
+
+Justificativa: O fluxo apresenta apenas dois pacotes enviados pelo cliente, com o servidor não respondendo. A ausência de resposta do servidor e a troca mínima de pacotes indicam uma varredura de portas ou serviços, característica de um SCAN."
+1974457,DoS slowloris,CAT-DoS,CAT-DoS,True,1,4.0,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: A longa duração (~103s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+2416407,Heartbleed,CAT-INTRUSION,CAT-DoS,False,1,4.39,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma longa duração (~119.3s) e uma razão de pacotes enviados/recebidos de 1:1, indicando uma tentativa de esgotar recursos do servidor. Além disso, o tamanho médio dos pacotes recebidos é de 3727 bytes, o que sugere uma tentativa de sobrecarregar o servidor com dados."
+1234447,Infiltration,CAT-INTRUSION,CAT-SCAN,False,1,3.56,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação, o que é característico de um SCAN."
+2344272,BENIGN,CAT-INDETERMINADO,CAT-WEB,False,1,3.78,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (1304 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+427974,PortScan,CAT-SCAN,CAT-BOTNET,False,1,3.73,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~61 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+1661960,SSH-Patator,CAT-BRUTE,CAT-INDETERMINADO,False,1,3.61,"CAT-INDETERMINADO
+
+Justificativa: A simetria perfeita entre os pacotes enviados e recebidos, sem repetição anômala, sugere tráfego inofensivo."
+1383264,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+1416706,Web Attack - XSS,CAT-WEB,CAT-WEB,True,1,3.8,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (1732 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+1388493,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.96,"CAT-INDETERMINADO
+
+Justificativa: A razão de pacotes enviados/recebidos é 1:1, indicando troca simétrica, e a duração do fluxo é de ~116 segundos, o que não é característico de nenhum dos padrões maliciosos conhecidos."
+543361,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.78,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~293 pacotes/s) e a assimetria entre os sentidos (23 enviados vs 33 recebidos) indicam atividade maliciosa característica de um botnet."
+67306,DDoS,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2321 bytes) atesta a intenção de degradação do serviço (DoS)."
+2351755,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.52,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2326 bytes) atesta a intenção de degradação do serviço (DoS)."
+2126705,DoS Hulk,CAT-DoS,CAT-DoS,True,1,5.66,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração prolongada (~101s) e uma razão de pacotes enviados/recebidos de 1:1, o que sugere que o servidor está respondendo a cada pacote enviado pelo cliente. No entanto, o tamanho médio dos pacotes recebidos é muito grande (2319 bytes), o que é incomum em tráfego legítimo. Além disso, a falta de repetição de pacotes e a ausência de flags SYN ou FIN sugerem que não se trata de um ataque de força bruta ou de reconhecimento de rede. Portanto, a categoria mais apropriada é Negação de Serviço (CAT-DoS), pois o fluxo parece estar tentando esgotar os recursos do servidor com pacotes grandes."
+696133,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.99,"CAT-INDETERMINADO
+
+Justificativa: A razão de pacotes enviados/recebidos é 1:1, indicando troca simétrica, e a duração do fluxo é de 66,6 segundos, o que não é característico de nenhum dos padrões maliciosos conhecidos."
+1977192,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.82,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.2 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1974893,DoS slowloris,CAT-DoS,CAT-SCAN,False,1,3.64,"CAT-SCAN
+
+Justificativa: O fluxo apresenta apenas dois pacotes enviados pelo cliente e um pacote recebido pelo servidor, com flags SYN e ACK, indicando uma varredura de portas ou serviços."
+2416290,Heartbleed,CAT-INTRUSION,CAT-DoS,False,1,5.13,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma longa duração (~119.3s) e uma razão de pacotes enviados/recebidos de 1:1, indicando que o servidor está respondendo a todos os pacotes enviados pelo cliente. Além disso, o tamanho médio dos pacotes recebidos é de 4371 bytes, o que é considerado grande. Essas características sugerem que o fluxo é uma negação de serviço (DoS), pois o cliente está enviando um grande volume de dados para o servidor, que está respondendo a todos eles, mas não está sendo capaz de processar a demanda."
+1273262,Infiltration,CAT-INTRUSION,CAT-SCAN,False,1,3.84,"CAT-SCAN
+
+Justificativa: O fluxo apresenta características típicas de varredura de rede, como troca de pacotes pequenos (6 bytes) e sem conteúdo de aplicação, com razão de pacotes enviados/recebidos igual a 1:1."
+1950917,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.99,"CAT-INDETERMINADO
+
+Justificativa: O fluxo é extremamente curto (0 segundos) e não há evidências de ataque malicioso. A ausência de pacotes recebidos do servidor e o tamanho médio dos pacotes recebidos igual a 0 bytes indicam apenas uma conexão TCP abortada."
+277501,PortScan,CAT-SCAN,CAT-DoS,False,1,4.55,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma razão de pacotes recebidos maior que enviados (1:2), indicando que o servidor está respondendo com um número maior de pacotes do que o cliente está enviando. Além disso, o tamanho médio dos pacotes recebidos é grande (1932 bytes), o que sugere que o fluxo pode estar relacionado a uma negação de serviço, pois o servidor está respondendo com conteúdo grande."
+1390189,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.73,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+1422280,Web Attack - XSS,CAT-WEB,CAT-DoS,False,1,4.43,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma longa duração (~67.3s) e uma razão de pacotes enviados/recebidos de 1:0, indicando que o servidor não está respondendo aos pacotes enviados pelo cliente. Além disso, o tamanho médio dos pacotes recebidos é de 1766 bytes, o que sugere que o ataque visa esgotar recursos do servidor."
+542846,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.77,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~300 pacotes/s) e a assimetria entre os sentidos (21 enviados vs 28 recebidos) indicam atividade maliciosa característica de um botnet."
+241515,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,4.68,"CAT-INDETERMINADO
+
+Justificativa: A razão de pacotes enviados/recebidos é 1:1, indicando troca simétrica, e a taxa de pacotes recebidos é ~0 pacotes/s, sugerindo que o fluxo não é agressivo. Além disso, a duração do fluxo é de ~116.7 segundos, o que pode ser considerado longo para um ataque malicioso, mas não é suficiente para classificar como CAT-DoS ou CAT-SCAN."
+149582,DDoS,CAT-DoS,CAT-DoS,True,1,4.67,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração curta, mas a razão de pacotes recebidos é maior do que os enviados, indicando que o servidor está respondendo com um grande número de pacotes, o que pode ser um sinal de Negação de Serviço. Além disso, o tamanho médio dos pacotes recebidos é grande (1934 bytes), o que também sugere que o fluxo pode ser um ataque de Negação de Serviço."
+2460381,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.52,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1939 bytes) atesta a intenção de degradação do serviço (DoS)."
+2005809,DoS Hulk,CAT-DoS,CAT-DoS,True,1,4.17,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto, mas a razão de pacotes recebidos é maior do que enviados, indicando que o servidor está respondendo a um ataque de negação de serviço. O tamanho dos pacotes também é grande, o que sugere que o ataque está tentando esgotar os recursos do servidor."
+1977393,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.83,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.1 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1695670,BENIGN,CAT-INDETERMINADO,CAT-BOTNET,False,1,3.82,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~197 pacotes/s) e a assimetria entre os sentidos (23 enviados vs 50 recebidos) indicam atividade maliciosa característica de um botnet."
+1962393,DoS slowloris,CAT-DoS,CAT-INDETERMINADO,False,1,3.86,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam que o fluxo pode ser inofensivo, mas não há evidências suficientes para classificá-lo como um ataque malicioso conhecido."
+2416877,Heartbleed,CAT-INTRUSION,CAT-WEB,False,1,3.79,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (3754 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+1268131,Infiltration,CAT-INTRUSION,CAT-SCAN,False,1,3.83,"CAT-SCAN
+
+Justificativa: O fluxo apresenta características típicas de varredura de rede, como troca de pacotes pequenos (6 bytes) e sem conteúdo de aplicação, com razão de pacotes enviados/recebidos de 1:1."
+403927,PortScan,CAT-SCAN,CAT-DoS,False,1,3.62,"CAT-DoS
+
+Justificativa: A ausência de respostas do servidor e a longa duração do fluxo indicam esgotamento de recursos via ataque lento (Slowloris)."
+1793852,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.69,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam tráfego inofensivo, sem evidências suficientes de ataque."
+1402142,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+1425512,Web Attack - XSS,CAT-WEB,CAT-WEB,True,1,3.8,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (1766 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+516935,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.68,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~330 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+46621,DDoS,CAT-DoS,CAT-DoS,True,1,3.52,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2320 bytes) atesta a intenção de degradação do serviço (DoS)."
+403246,BENIGN,CAT-INDETERMINADO,CAT-WEB,False,1,4.24,"CAT-WEB
+
+Justificativa: O fluxo apresenta um alto volume de requisições com respostas de tamanho considerável (1273 bytes), indicando exploração de aplicação web. A razão de pacotes recebidos (2:1) sugere que o servidor está processando e devolvendo conteúdo, o que é típico de ataques a aplicação web."
+2442045,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.52,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2326 bytes) atesta a intenção de degradação do serviço (DoS)."
+1982218,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.66,"CAT-DoS
+
+Justificativa: O tamanho elevado dos pacotes (1932 bytes) e a resposta quase nula do servidor indicam esgotamento de recursos via ataque lento (Slowloris)."
+1980484,DoS Slowhttptest,CAT-DoS,CAT-SCAN,False,1,3.58,"CAT-SCAN
+
+Justificativa: O fluxo apresenta apenas 2 pacotes enviados pelo cliente, com o servidor não respondendo, o que sugere uma varredura de portas ou serviços."
+1950355,DoS slowloris,CAT-DoS,CAT-DoS,True,1,4.01,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: A longa duração (~103s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+915081,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,4.65,"CAT-INDETERMINADO
+
+Justificativa: A razão de pacotes enviados/recebidos é 1:1, indicando troca simétrica, e a taxa de pacotes recebidos é ~0 pacotes/s, sugerindo que o fluxo não é agressivo. Além disso, a duração do fluxo é de ~118 segundos, o que pode ser considerado longo para um ataque malicioso, mas não é suficiente para classificar como CAT-DoS ou CAT-SCAN."
+2416789,Heartbleed,CAT-INTRUSION,CAT-WEB,False,1,3.79,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (3780 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+1245679,Infiltration,CAT-INTRUSION,CAT-SCAN,False,1,3.57,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação, o que é característico de um SCAN."
+330767,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.78,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+1367457,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.73,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+2304942,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,5.43,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração prolongada (~52s) e uma razão de pacotes enviados/recebidos de 1:1, indicando que o servidor está respondendo a cada pacote enviado pelo cliente. No entanto, o tamanho médio dos pacotes recebidos é relativamente grande (1012 bytes), o que sugere que o fluxo pode ser uma negação de serviço (DoS), pois o servidor está sendo sobrecarregado com pacotes grandes. Além disso, a falta de flags SYN, ACK, FIN e RST sugere que o fluxo não é um reconhecimento de rede (CAT-SCAN) ou uma força bruta de credenciais (CAT-BRUTE)."
+1425917,Web Attack - XSS,CAT-WEB,CAT-WEB,True,1,3.79,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (1684 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+540543,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.78,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~374 pacotes/s) e a assimetria entre os sentidos (19 enviados vs 31 recebidos) indicam atividade maliciosa característica de um botnet."
+131567,DDoS,CAT-DoS,CAT-DoS,True,1,3.75,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma longa duração (~92.3s) e uma resposta quase nula do servidor, indicando esgotamento de recursos via ataque lento (Slowloris)."
+2408771,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1947 bytes) atesta a intenção de degradação do serviço (DoS)."
+1596733,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,5.43,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma razão de pacotes enviados/recebidos de 1:1, indicando que o servidor está respondendo a cada pacote enviado pelo cliente. No entanto, a duração do fluxo é relativamente curta (~11.3 segundos) e o tamanho médio dos pacotes recebidos é elevado (1900 bytes). Além disso, a taxa de pacotes recebidos é moderada (~5 pacotes/s). Essas características sugerem que o fluxo pode ser uma tentativa de Negação de Serviço (DoS), pois o cliente está enviando pacotes grandes e o servidor está respondendo, o que pode levar a esgotamento de recursos do servidor."
+2067063,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1932 bytes) atesta a intenção de degradação do serviço (DoS)."
+1978866,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.83,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.1 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1974883,DoS slowloris,CAT-DoS,CAT-SCAN,False,1,3.65,"CAT-SCAN
+
+Justificativa: O fluxo apresenta apenas dois pacotes enviados pelo cliente e um pacote recebido pelo servidor, com flags SYN e ACK, indicando uma varredura de portas ou serviços."
+2416418,Heartbleed,CAT-INTRUSION,CAT-DoS,False,1,4.38,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma longa duração (~119.3s) e uma razão de pacotes enviados/recebidos de 1:1, indicando uma tentativa de esgotar recursos do servidor. Além disso, o tamanho médio dos pacotes recebidos é de 3773 bytes, o que sugere uma tentativa de sobrecarregar o servidor com dados."
+1936831,BENIGN,CAT-INDETERMINADO,CAT-SCAN,False,1,3.62,"CAT-SCAN
+
+Justificativa: O fluxo apresenta características típicas de varredura de portas ou serviços, como a troca de pacotes pequenos e a ausência de conteúdo de aplicação."
+1283796,Infiltration,CAT-INTRUSION,CAT-SCAN,False,1,3.83,"CAT-SCAN
+
+Justificativa: O fluxo apresenta características típicas de varredura de rede, como troca de pacotes pequenos (6 bytes) e sem conteúdo de aplicação, com razão de pacotes enviados/recebidos de 1:1."
+335962,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.77,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+1364424,Web Attack - Brute Force,CAT-WEB,CAT-DoS,False,1,4.24,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração curta, mas o tamanho dos pacotes é grande (1065 bytes), o que sugere que o ataque visa esgotar recursos do servidor. Além disso, a razão de pacotes enviados/recebidos é 1:1, o que é característico de ataques de negação de serviço."
+1420321,Web Attack - XSS,CAT-WEB,CAT-WEB,True,1,3.79,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (1611 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+935387,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,3.64,"CAT-DoS
+
+Justificativa: A longa duração (~112.2s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris)."
+536597,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.7,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~350 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+58134,DDoS,CAT-DoS,CAT-BOTNET,False,1,3.69,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~263 pacotes/s) e a assimetria entre os sentidos (1:3) indicam atividade maliciosa característica de um botnet."
+2177483,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1939 bytes) atesta a intenção de degradação do serviço (DoS)."
+2081952,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.74,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração prolongada (~98.5s) e uma resposta quase nula do servidor, indicando esgotamento de recursos via ataque lento (Slowloris)."
+240735,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.67,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam tráfego inofensivo, sem evidências suficientes de ataque."
+1976949,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.83,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.1 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1958312,DoS slowloris,CAT-DoS,CAT-INDETERMINADO,False,1,3.9,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam que o fluxo pode ser inofensivo, mas não há evidências suficientes para classificá-lo como um ataque malicioso conhecido."
+1182755,Infiltration,CAT-INTRUSION,CAT-BRUTE,False,1,3.61,"CAT-BRUTE
+
+Justificativa: O alto volume de pacotes associado a flags de SYN (1) caracteriza repetição automatizada de tentativas de autenticação (Força Bruta)."
+276508,PortScan,CAT-SCAN,CAT-INDETERMINADO,False,1,3.89,"CAT-INDETERMINADO
+
+Justificativa: A duração extremamente curta (~0.0 segundos) e a taxa de pacotes recebidos (~2345 pacotes/s) são anormais, mas não há evidências suficientes de ataque malicioso conhecido."
+269272,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,3.6,"CAT-DoS
+
+Justificativa: A longa duração (~61s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris)."
+1366869,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (767 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+1416070,Web Attack - XSS,CAT-WEB,CAT-WEB,True,1,3.8,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (1733 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+543501,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.7,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~440 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+37497,DDoS,CAT-DoS,CAT-DoS,True,1,3.49,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2902 bytes) atesta a intenção de degradação do serviço (DoS)."
+477447,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.75,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e sem repetição anômala, combinada com o protocolo não-TCP (provavelmente UDP), não configura um padrão malicioso conhecido."
+2420215,DoS GoldenEye,CAT-DoS,CAT-INDETERMINADO,False,1,4.0,"CAT-INDETERMINADO
+
+Justificativa: A razão de pacotes enviados/recebidos é 1:1, indicando troca simétrica, e o tamanho médio dos pacotes recebidos é de 881 bytes, o que não é característico de nenhum dos padrões maliciosos conhecidos."
+2059960,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1932 bytes) atesta a intenção de degradação do serviço (DoS)."
+1975460,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.64,"CAT-DoS
+
+Justificativa: A longa duração (~108.3s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris)."
+1970638,DoS slowloris,CAT-DoS,CAT-DoS,True,1,3.84,"CAT-DoS
+
+Justificativa: A longa duração (~103s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+1539046,BENIGN,CAT-INDETERMINADO,CAT-WEB,False,1,4.21,"CAT-WEB
+
+Justificativa: O fluxo apresenta um alto volume de requisições com respostas de tamanho considerável (720 bytes), indicando exploração de aplicação web. A razão de pacotes enviados/recebidos de 1:1 sugere que o servidor está processando e devolvendo conteúdo, o que é característico de ataques a aplicação web."
+1216827,Infiltration,CAT-INTRUSION,CAT-SCAN,False,1,3.59,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação, o que é característico de um SCAN."
+358893,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.78,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+1395205,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+1417743,Web Attack - XSS,CAT-WEB,CAT-WEB,True,1,3.8,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (1766 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+1576664,BENIGN,CAT-INDETERMINADO,CAT-WEB,False,1,4.24,"CAT-WEB
+
+Justificativa: O fluxo apresenta um alto volume de requisições com respostas de tamanho considerável (1268 bytes), indicando exploração de aplicação web. A razão de pacotes recebidos (2:1) sugere que o servidor está processando e devolvendo conteúdo, o que é típico de ataques a aplicação web."
+532249,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.79,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~624 pacotes/s) e a assimetria entre os sentidos (28 enviados vs 51 recebidos) indicam atividade maliciosa característica de um botnet."
+148833,DDoS,CAT-DoS,CAT-DoS,True,1,4.23,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto (~1s), mas a razão de pacotes recebidos (5) é quase o dobro dos enviados (3), indicando que o servidor está respondendo com um grande número de pacotes, o que pode ser um sinal de esgotamento de recursos via ataque lento (Slowloris)."
+2368822,DoS GoldenEye,CAT-DoS,CAT-SCAN,False,1,3.6,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca mínima de pacotes extremamente pequenos (0 bytes), sem payload de aplicação, o que é característico de um SCAN."
+2152645,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.7,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração prolongada (~98.1s) e uma resposta quase nula do servidor, indicando esgotamento de recursos via ataque lento (Slowloris)."
+401554,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,3.64,"CAT-DoS
+
+Justificativa: A longa duração (~68.3s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris)."
+1979575,DoS Slowhttptest,CAT-DoS,CAT-SCAN,False,1,3.58,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca mínima de pacotes extremamente pequenos (0 bytes), sem payload de aplicação, o que é característico de um SCAN."
+1947131,DoS slowloris,CAT-DoS,CAT-INDETERMINADO,False,1,3.86,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam que o fluxo pode ser inofensivo, mas não há evidências suficientes para classificá-lo como um ataque malicioso conhecido."
+1288933,Infiltration,CAT-INTRUSION,CAT-SCAN,False,1,3.58,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação, o que é característico de um SCAN."
+404503,PortScan,CAT-SCAN,CAT-DoS,False,1,4.88,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto (~0.7s), mas a razão de pacotes recebidos (2) é significativamente maior do que os enviados (1), indicando que o servidor está respondendo a um número maior de pacotes do que o cliente enviou. Além disso, o tamanho médio dos pacotes recebidos é grande (1932 bytes), o que sugere que o servidor está enviando conteúdo de resposta, o que é típico de ataques de Negação de Serviço (DoS)."
+1581470,BENIGN,CAT-INDETERMINADO,CAT-BOTNET,False,1,3.78,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~180 pacotes/s) e a assimetria entre os sentidos (27 enviados vs 31 recebidos) indicam atividade maliciosa característica de um botnet."
+1363616,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.79,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (1047 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+1423013,Web Attack - XSS,CAT-WEB,CAT-DoS,False,1,4.44,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma longa duração (~68.1s) e uma razão de pacotes enviados/recebidos de 1:0, indicando que o servidor não está respondendo aos pacotes enviados pelo cliente. Além disso, o tamanho médio dos pacotes recebidos é de 1732 bytes, o que sugere que o ataque visa esgotar recursos do servidor."
+543466,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.79,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~178 pacotes/s) e a assimetria entre os sentidos (28 enviados vs 49 recebidos) indicam atividade maliciosa característica de um botnet."
+126286,DDoS,CAT-DoS,CAT-DoS,True,1,4.11,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto (~0.5s), mas a razão de pacotes recebidos (5) é quase o dobro dos enviados (3), indicando que o servidor está respondendo com conteúdo, mas a duração curta sugere que o objetivo é esgotar recursos do servidor."
+1181844,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,4.95,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma longa duração (~117.2s) e uma razão de pacotes enviados/recebidos de 1:1, indicando que o servidor está respondendo a todos os pacotes enviados pelo cliente. Além disso, o tamanho médio dos pacotes recebidos é de 1868 bytes, o que é considerado grande. Essas características sugerem que o fluxo pode ser um ataque de Negação de Serviço (DoS), pois o servidor está sendo sobrecarregado com uma grande quantidade de dados."
+2451494,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2326 bytes) atesta a intenção de degradação do serviço (DoS)."
+2113109,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.71,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração prolongada (~100s) e uma resposta quase nula do servidor, indicando esgotamento de recursos via ataque lento (Slowloris)."
+1980060,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.83,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.1 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1950009,DoS slowloris,CAT-DoS,CAT-DoS,True,1,3.85,"CAT-DoS
+
+Justificativa: A longa duração (~103s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+721608,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,4.32,"CAT-INDETERMINADO
+
+Justificativa: A razão de pacotes enviados/recebidos é 1:1, indicando troca simétrica, e a taxa de pacotes recebidos é ~0 pacotes/s, sugerindo que o fluxo não é agressivo. Além disso, não há evidências de repetição anômala ou características típicas de ataques maliciosos conhecidos."
+1258794,Infiltration,CAT-INTRUSION,CAT-SCAN,False,1,3.84,"CAT-SCAN
+
+Justificativa: O fluxo apresenta características típicas de varredura de rede, como troca de pacotes pequenos (6 bytes) e simetria entre os sentidos, sem evidências de repetição anômala ou exploração de vulnerabilidade."
+407438,PortScan,CAT-SCAN,CAT-INDETERMINADO,False,1,4.02,"CAT-INDETERMINADO
+
+Justificativa: A duração extremamente curta (~0.0 segundos) e a alta taxa de pacotes recebidos (~3193 pacotes/s) indicam uma conexão de curta duração, mas não há evidências suficientes de ataque malicioso conhecido."
+1394332,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+541209,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.79,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~854 pacotes/s) e a assimetria entre os sentidos (39 enviados vs 84 recebidos) indicam atividade maliciosa característica de um botnet."
+196246,BENIGN,CAT-INDETERMINADO,CAT-SCAN,False,1,4.01,"CAT-SCAN
+
+Justificativa: O fluxo é extremamente curto (~0.6s) e apresenta troca mínima de pacotes extremamente pequenos (13 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+120921,DDoS,CAT-DoS,CAT-DoS,True,1,3.52,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2321 bytes) atesta a intenção de degradação do serviço (DoS)."
+2450933,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1939 bytes) atesta a intenção de degradação do serviço (DoS)."
+2136221,DoS Hulk,CAT-DoS,CAT-DoS,True,1,4.42,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração prolongada (~85.4s) e uma razão de pacotes enviados/recebidos de 1:0, indicando que o servidor não está respondendo aos pacotes enviados pelo cliente. Além disso, o tamanho médio dos pacotes recebidos é de 2319 bytes, o que sugere que o ataque visa esgotar recursos do servidor."
+1979817,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.83,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.1 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1157615,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.99,"CAT-INDETERMINADO
+
+Justificativa: O fluxo é extremamente curto (0 segundos) e não há evidências de ataque malicioso. A ausência de pacotes recebidos do servidor e o tamanho médio dos pacotes recebidos igual a 0 bytes indicam apenas uma conexão TCP abortada."
+1950603,DoS slowloris,CAT-DoS,CAT-DoS,True,1,3.84,"CAT-DoS
+
+Justificativa: A longa duração (~106s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+1226802,Infiltration,CAT-INTRUSION,CAT-SCAN,False,1,3.58,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação, o que é característico de um SCAN."
+371064,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.77,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+1401596,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.73,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+2169467,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,4.31,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma duração curta, mas uma taxa de pacotes recebidos extremamente alta (~43 pacotes/s), indicando uma tentativa de esgotar recursos do servidor. Além disso, o tamanho médio dos pacotes recebidos é grande (2024 bytes), o que sugere uma tentativa de Negação de Serviço."
+519313,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.69,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~434 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+37836,DDoS,CAT-DoS,CAT-DoS,True,1,3.52,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1934 bytes) atesta a intenção de degradação do serviço (DoS)."
+2177071,DoS GoldenEye,CAT-DoS,CAT-WEB,False,1,3.61,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (705 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo."
+2084553,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.71,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração prolongada (~100s) e uma resposta quase nula do servidor, indicando esgotamento de recursos via ataque lento (Slowloris)."
+433244,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,4.48,"CAT-INDETERMINADO
+
+Justificativa: A razão de pacotes enviados/recebidos é 1:1, indicando troca simétrica, e a taxa de pacotes recebidos é ~0 pacotes/s, sugerindo que o fluxo não é agressivo. Além disso, o tamanho médio dos pacotes recebidos é de 43 bytes, o que não é característico de nenhum dos padrões maliciosos conhecidos."
+1977870,DoS Slowhttptest,CAT-DoS,CAT-SCAN,False,1,3.85,"CAT-SCAN
+
+Justificativa: O fluxo apresenta apenas dois pacotes enviados pelo cliente, com o servidor não respondendo. A ausência de resposta do servidor e a troca mínima de pacotes indicam uma varredura de portas ou serviços, característica de um SCAN."
+1962534,DoS slowloris,CAT-DoS,CAT-INDETERMINADO,False,1,3.87,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam que o fluxo pode ser inofensivo, mas não há evidências suficientes para classificá-lo como um ataque malicioso conhecido."
+1188159,Infiltration,CAT-INTRUSION,CAT-SCAN,False,1,3.62,"CAT-SCAN
+
+Justificativa: O fluxo apresenta características típicas de varredura de portas, como a troca de apenas um pacote (SYN) e a ausência de resposta do servidor."
+354710,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.76,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+715440,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.8,"CAT-INDETERMINADO
+
+Justificativa: A razão de pacotes enviados/recebidos é 1:1, indicando troca simétrica, e a duração do fluxo é curta, não configurando ataque Web nem Botnet."
+1378825,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.76,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+526949,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.7,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~656 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+47058,DDoS,CAT-DoS,CAT-DoS,True,1,3.75,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma longa duração (~73.7s) e uma resposta quase nula do servidor, indicando esgotamento de recursos via ataque lento (Slowloris)."
+2363460,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1939 bytes) atesta a intenção de degradação do serviço (DoS)."
+636084,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.68,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam tráfego inofensivo, sem evidências suficientes de ataque."
+2111499,DoS Hulk,CAT-DoS,CAT-DoS,True,1,4.07,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração prolongada (~86s) e uma resposta quase nula do servidor, indicando esgotamento de recursos via ataque lento (Slowloris). O tamanho elevado do payload (1932 bytes) também sugere que se trata de uma negação de serviço."
+1979033,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.82,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.1 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1968603,DoS slowloris,CAT-DoS,CAT-INDETERMINADO,False,1,3.87,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam que o fluxo pode ser inofensivo, mas não há evidências suficientes para classificá-lo como um ataque malicioso conhecido."
+1230828,Infiltration,CAT-INTRUSION,CAT-SCAN,False,1,3.7,"CAT-SCAN
+
+Justificativa: O fluxo apresenta características típicas de varredura de portas ou serviços, como troca simétrica de pacotes pequenos (6 bytes) e ausência de conteúdo de aplicação."
+2047694,BENIGN,CAT-INDETERMINADO,CAT-SCAN,False,1,3.61,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca mínima de pacotes extremamente pequenos (58 bytes), sem payload de aplicação, o que é característico de um varredura simples."
+351140,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.77,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+1390297,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+540750,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.93,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~603 pacotes/s) em relação ao número de pacotes enviados pelo cliente (29) e a assimetria entre os sentidos (1:2) indicam atividade de botnet, característica de hosts comprometidos."
+180350,DDoS,CAT-DoS,CAT-DoS,True,1,3.95,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto (~0.2s), mas a razão de pacotes recebidos (5) é quase o dobro dos enviados (3), indicando que o servidor está respondendo a um ataque de Negação de Serviço."
+284761,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.76,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e sem repetição anômala, combinada com o protocolo não-TCP (provavelmente UDP), não configura um padrão malicioso conhecido."
+2367194,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,4.01,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração de ~11.7 segundos, com um número relativamente baixo de pacotes enviados e recebidos, mas com um tamanho médio dos pacotes recebidos de 881 bytes, o que sugere uma tentativa de esgotar recursos do servidor."
+2154391,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1932 bytes) atesta a intenção de degradação do serviço (DoS)."
+1976047,DoS Slowhttptest,CAT-DoS,CAT-SCAN,False,1,3.58,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca mínima de pacotes extremamente pequenos (0 bytes), sem payload de aplicação, o que é característico de um SCAN."
+1957904,DoS slowloris,CAT-DoS,CAT-DoS,True,1,3.72,"CAT-DoS
+
+Justificativa: A longa duração (~106s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+1716698,BENIGN,CAT-INDETERMINADO,CAT-SCAN,False,1,3.65,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca mínima de pacotes extremamente pequenos (46 bytes), sem payload de aplicação, o que é característico de uma varredura de rede."
+1251387,Infiltration,CAT-INTRUSION,CAT-SCAN,False,1,3.89,"CAT-SCAN
+
+Justificativa: O fluxo apresenta características típicas de varredura de portas ou serviços, como troca de pacotes pequenos (6 bytes) e simetria entre os sentidos, sem evidências de repetição anômala ou exploração de vulnerabilidade."
+376270,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.77,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+1400968,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+541204,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.7,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~518 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+1689608,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.64,"CAT-INDETERMINADO
+
+Justificativa: A simetria perfeita e a ausência de repetição anômala indicam tráfego inofensivo, sem evidências suficientes de ataque."
+57265,DDoS,CAT-DoS,CAT-DoS,True,1,3.97,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma longa duração (~77s) e uma resposta quase nula do servidor, indicando esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+2490640,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1939 bytes) atesta a intenção de degradação do serviço (DoS)."
+2087553,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1932 bytes) atesta a intenção de degradação do serviço (DoS)."
+1976927,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.83,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.1 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1636042,BENIGN,CAT-INDETERMINADO,CAT-BOTNET,False,1,3.73,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~184 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+1962696,DoS slowloris,CAT-DoS,CAT-DoS,True,1,4.01,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: A longa duração (~103s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+1292239,Infiltration,CAT-INTRUSION,CAT-SCAN,False,1,3.52,"CAT-SCAN
+
+Justificativa: A troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação, indica varredura de portas ou serviços."
+425999,PortScan,CAT-SCAN,CAT-BOTNET,False,1,4.22,"CAT-BOTNET
+
+Justificativa: O fluxo é extremamente curto, mas a taxa de pacotes recebidos é extremamente alta (2215 pacotes/s), o que sugere atividade de botnet. Além disso, a razão de pacotes enviados/recebidos é 1:1, o que é característico de tráfego de botnet."
+1377315,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.73,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+1621384,BENIGN,CAT-INDETERMINADO,CAT-BOTNET,False,1,3.83,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~303 pacotes/s) e a assimetria entre os sentidos (38 enviados vs 64 recebidos) indicam atividade maliciosa característica de um botnet."
+543294,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.78,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~413 pacotes/s) e a assimetria entre os sentidos (26 enviados vs 34 recebidos) indicam atividade maliciosa característica de um botnet."
+89355,DDoS,CAT-DoS,CAT-DoS,True,1,4.15,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto (~0.6s), mas a razão de pacotes recebidos (2) é significativamente maior do que os enviados (1), indicando que o servidor está respondendo a um fluxo de pacotes, mas com uma resposta desproporcional, sugerindo esgotamento de recursos."
+2429822,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1939 bytes) atesta a intenção de degradação do serviço (DoS)."
+2101170,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1932 bytes) atesta a intenção de degradação do serviço (DoS)."
+137222,BENIGN,CAT-INDETERMINADO,CAT-SCAN,False,1,3.72,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca de pacotes mínimos (7 bytes) com uma razão de pacotes enviados/recebidos de 1:2, indicando varredura de portas ou serviços."
+1976101,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.82,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.1 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1962554,DoS slowloris,CAT-DoS,CAT-INDETERMINADO,False,1,3.87,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam que o fluxo pode ser inofensivo, mas não há evidências suficientes para classificá-lo como um ataque malicioso conhecido."
+1184029,Infiltration,CAT-INTRUSION,CAT-BOTNET,False,1,3.81,"CAT-BOTNET
+
+Justificativa: O alto volume de pacotes associado a flags de sincronização (SYN) e a assimetria entre os sentidos indicam atividade de botnet, caracterizada por repetição de pacotes maliciosos."
+332988,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.77,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+1630264,BENIGN,CAT-INDETERMINADO,CAT-BOTNET,False,1,3.84,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~110 pacotes/s) e a assimetria entre os sentidos (9 pacotes enviados vs 12 pacotes recebidos) indicam atividade maliciosa característica de um botnet."
+1387778,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+519785,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.7,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~805 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+133491,DDoS,CAT-DoS,CAT-INDETERMINADO,False,1,4.22,"CAT-INDETERMINADO
+
+Justificativa: A duração extremamente curta (~0.0 segundos) e a razão de pacotes recebidos maior que enviados (1:2) indicam que o fluxo pode ser uma falha de conexão ou telemetria benigna, mas não há evidências suficientes para classificá-lo como um ataque malicioso."
+2385900,DoS GoldenEye,CAT-DoS,CAT-SCAN,False,1,3.58,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca mínima de pacotes extremamente pequenos (0 bytes), sem payload de aplicação, o que é característico de um SCAN."
+2162703,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.83,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e sem repetição anômala, combinada com o protocolo não-TCP (provavelmente UDP), não apresenta evidências suficientes de ataque malicioso conhecido."
+2032319,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1932 bytes) atesta a intenção de degradação do serviço (DoS)."
+1975639,DoS Slowhttptest,CAT-DoS,CAT-SCAN,False,1,3.59,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca mínima de pacotes extremamente pequenos (0 bytes), sem payload de aplicação, o que é característico de um SCAN."
+1937950,DoS slowloris,CAT-DoS,CAT-SCAN,False,1,3.57,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca mínima de pacotes extremamente pequenos (0 bytes), sem payload de aplicação, o que é característico de um SCAN."
+277362,PortScan,CAT-SCAN,CAT-BOTNET,False,1,4.22,"CAT-BOTNET
+
+Justificativa: O fluxo é extremamente curto, mas a taxa de pacotes recebidos é extremamente alta (2395 pacotes/s), o que sugere atividade de botnet. Além disso, a razão de pacotes enviados/recebidos é 1:1, o que é característico de tráfego de botnet."
+1478209,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,3.6,"CAT-DoS
+
+Justificativa: A longa duração (~117s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris)."
+1369367,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.73,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+543366,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.7,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~471 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+133313,DDoS,CAT-DoS,CAT-DoS,True,1,3.97,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto (~0.7s), mas a razão de pacotes recebidos (2) em relação aos enviados (1) é anormalmente alta, sugerindo que o servidor está respondendo a um ataque de Negação de Serviço."
+2390122,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.55,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2326 bytes) atesta a intenção de degradação do serviço (DoS)."
+1174603,BENIGN,CAT-INDETERMINADO,CAT-BOTNET,False,1,3.7,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~48 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+2146484,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.69,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O tamanho maciço dos pacotes (1656 bytes) atesta a intenção de degradação do serviço (DoS)."
+1975448,DoS Slowhttptest,CAT-DoS,CAT-SCAN,False,1,3.58,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca mínima de pacotes extremamente pequenos (0 bytes), sem payload de aplicação, o que é característico de um SCAN."
+1974659,DoS slowloris,CAT-DoS,CAT-SCAN,False,1,3.59,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca mínima de pacotes extremamente pequenos (0 bytes), sem payload de aplicação, o que é característico de um SCAN."
+355739,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.76,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+834616,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.99,"CAT-INDETERMINADO
+
+Justificativa: O fluxo é extremamente curto (0 segundos) e não há evidências de ataque malicioso. A ausência de pacotes recebidos do servidor e o tamanho médio dos pacotes recebidos igual a 0 bytes indicam apenas uma conexão TCP abortada."
+1389216,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+540688,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.78,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~669 pacotes/s) e a assimetria entre os sentidos (27 enviados vs 51 recebidos) indicam atividade maliciosa característica de um botnet."
+158559,DDoS,CAT-DoS,CAT-BOTNET,False,1,3.58,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~75 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+2464686,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1939 bytes) atesta a intenção de degradação do serviço (DoS)."
+1227845,BENIGN,CAT-INDETERMINADO,CAT-SCAN,False,1,3.66,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca mínima de pacotes extremamente pequenos (26 bytes), sem payload de aplicação, o que é característico de uma varredura de rede."
+2043306,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.52,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1932 bytes) atesta a intenção de degradação do serviço (DoS)."
+1975248,DoS Slowhttptest,CAT-DoS,CAT-SCAN,False,1,3.6,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca mínima de pacotes extremamente pequenos (0 bytes), sem payload de aplicação, o que é característico de um SCAN."
+1968118,DoS slowloris,CAT-DoS,CAT-INDETERMINADO,False,1,3.87,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam que o fluxo pode ser inofensivo, mas não há evidências suficientes para classificá-lo como um ataque malicioso conhecido."
+277344,PortScan,CAT-SCAN,CAT-DoS,False,1,4.54,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma razão de pacotes recebidos maior que enviados (1:2), indicando que o servidor está respondendo com um número maior de pacotes do que o cliente está enviando. Além disso, o tamanho médio dos pacotes recebidos é grande (1932 bytes), o que sugere que o fluxo pode estar relacionado a uma negação de serviço, pois o servidor está respondendo com conteúdo grande."
+873106,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,4.42,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma duração curta, mas a razão de pacotes recebidos é maior do que os enviados, indicando que o servidor está respondendo a um ataque de negação de serviço. Além disso, o tamanho médio dos pacotes recebidos é grande (1664 bytes), o que sugere que o ataque está tentando esgotar os recursos do servidor."
+1372339,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+535790,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.8,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~123 pacotes/s) e a assimetria entre os sentidos (22 enviados vs 30 recebidos) indicam atividade maliciosa característica de um botnet."
+178376,DDoS,CAT-DoS,CAT-DoS,True,1,4.15,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto (~0.7s), mas a razão de pacotes recebidos (2) é significativamente maior do que os enviados (1), indicando que o servidor está respondendo a um fluxo de pacotes, mas com uma resposta desproporcional, sugerindo esgotamento de recursos."
+2177022,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.54,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2908 bytes) atesta a intenção de degradação do serviço (DoS)."
+2247207,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,4.05,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração de ~10.7 segundos, o que é considerado longo para um simples SCAN. Além disso, o tamanho médio dos pacotes recebidos é de 1496 bytes, o que é grande demais para um pacote de varredura."
+2144163,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2899 bytes) atesta a intenção de degradação do serviço (DoS)."
+1977859,DoS Slowhttptest,CAT-DoS,CAT-SCAN,False,1,3.82,"CAT-SCAN
+
+Justificativa: O fluxo é extremamente curto (3.3s) e caracteriza-se por troca mínima de pacotes (2 enviados e 0 recebidos), com flags de SYN e ACK, indicando varredura de portas."
+1974540,DoS slowloris,CAT-DoS,CAT-DoS,True,1,3.85,"CAT-DoS
+
+Justificativa: A longa duração (~106s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+361577,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.77,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+2329300,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,3.64,"CAT-DoS
+
+Justificativa: A longa duração (~116.2s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris)."
+1383389,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+524947,Bot,CAT-BOTNET,CAT-BOTNET,True,1,3.7,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~321 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+124728,DDoS,CAT-DoS,CAT-DoS,True,1,4.39,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto (~0.0 segundos), mas a taxa de pacotes recebidos (~234 pacotes/s) é anormalmente alta, sugerindo uma tentativa de esgotar recursos do servidor. Além disso, o tamanho médio dos pacotes recebidos (2900 bytes) é grande, o que também é característico de ataques de Negação de Serviço."
+2480499,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2326 bytes) atesta a intenção de degradação do serviço (DoS)."
+641316,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,4.47,"CAT-INDETERMINADO
+
+Justificativa: A razão de pacotes enviados/recebidos é 1:1, indicando troca simétrica, e a taxa de pacotes recebidos é ~0 pacotes/s, sugerindo que o fluxo não é agressivo. Além disso, o tamanho médio dos pacotes recebidos é de 272 bytes, o que não é característico de nenhum dos padrões maliciosos conhecidos."
+2033718,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.99,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma longa duração (~99.3s) e uma resposta quase nula do servidor, indicando esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+1976733,DoS Slowhttptest,CAT-DoS,CAT-SCAN,False,1,3.82,"CAT-SCAN
+
+Justificativa: O fluxo é extremamente curto (3.3s) e caracteriza-se por troca mínima de pacotes (2 enviados e 0 recebidos), com flags de SYN e ACK, indicando varredura de portas."
+1963406,DoS slowloris,CAT-DoS,CAT-DoS,True,1,4.01,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: A longa duração (~103s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+406418,PortScan,CAT-SCAN,CAT-BOTNET,False,1,4.21,"CAT-BOTNET
+
+Justificativa: O fluxo é extremamente curto, mas a taxa de pacotes recebidos é extremamente alta (2233 pacotes/s), o que sugere atividade de botnet. Além disso, a razão de pacotes enviados/recebidos é 1:1, o que é característico de tráfego de botnet."
+110301,BENIGN,CAT-INDETERMINADO,CAT-SCAN,False,1,3.81,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca de pacotes extremamente pequenos (5 bytes) e uma razão de pacotes enviados/recebidos de 1:6, o que sugere uma varredura de portas ou serviços."
+1391366,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.73,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+27444,DDoS,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2900 bytes) atesta a intenção de degradação do serviço (DoS)."
+2177103,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,4.29,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração prolongada (~18s) e uma razão de pacotes enviados/recebidos de 1:0, indicando que o servidor não está respondendo. Além disso, o tamanho médio dos pacotes recebidos é de 2908 bytes, o que sugere que o ataque visa esgotar recursos do servidor."
+2080853,DoS Hulk,CAT-DoS,CAT-DoS,True,1,5.57,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração prolongada (~85s) e uma razão de pacotes enviados/recebidos de 1:1, indicando que o servidor está respondendo a cada pacote enviado pelo cliente. No entanto, o tamanho médio dos pacotes recebidos é muito grande (1932 bytes), o que sugere que o cliente está enviando pacotes com conteúdo significativo, em vez de apenas varrendo portas ou serviços. Além disso, a falta de repetição de pacotes e a ausência de flags SYN ou FIN sugerem que não é um ataque de força bruta ou um reconhecimento de rede. Portanto, a categoria mais apropriada é CAT-DoS, Negação de Serviço."
+601095,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.61,"CAT-INDETERMINADO
+
+Justificativa: A simetria perfeita entre os pacotes enviados e recebidos, sem repetição anômala, sugere tráfego inofensivo."
+1976951,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.83,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.1 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1967149,DoS slowloris,CAT-DoS,CAT-DoS,True,1,3.84,"CAT-DoS
+
+Justificativa: A longa duração (~103s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+355795,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.77,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+1379335,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+1398817,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.67,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam tráfego inofensivo, sem evidências suficientes de ataque."
+133301,DDoS,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2900 bytes) atesta a intenção de degradação do serviço (DoS)."
+2349758,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.52,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2326 bytes) atesta a intenção de degradação do serviço (DoS)."
+2097393,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2319 bytes) atesta a intenção de degradação do serviço (DoS)."
+1975820,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.82,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.1 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1651455,BENIGN,CAT-INDETERMINADO,CAT-SCAN,False,1,4.86,"CAT-SCAN
+
+Justificativa: O fluxo é extremamente curto (0.1s) e apresenta uma taxa de pacotes recebidos muito alta (~43 pacotes/s), com tamanho médio dos pacotes recebidos igual a 0 bytes. Além disso, a razão de pacotes enviados/recebidos é 1:0, o que sugere que o cliente está enviando pacotes e o servidor não está respondendo. Essas características são típicas de um varredura de portas ou serviços, que busca identificar aberturas de segurança no servidor."
+1962415,DoS slowloris,CAT-DoS,CAT-INDETERMINADO,False,1,3.87,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam que o fluxo pode ser inofensivo, mas não há evidências suficientes para classificá-lo como um ataque malicioso conhecido."
+365804,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.77,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+1395820,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+62911,DDoS,CAT-DoS,CAT-BOTNET,False,1,3.73,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~72 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+1275770,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,4.55,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma razão de pacotes recebidos maior que enviados (1:2), indicando que o servidor está respondendo com mais frequência do que o cliente está enviando pacotes. Além disso, o tamanho médio dos pacotes recebidos é relativamente grande (1348 bytes), o que sugere que o servidor está enviando conteúdo de resposta, o que é característico de uma negação de serviço."
+2430365,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.54,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2326 bytes) atesta a intenção de degradação do serviço (DoS)."
+2024597,DoS Hulk,CAT-DoS,CAT-DoS,True,1,5.73,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração prolongada (~98.4s) e uma razão de pacotes enviados/recebidos de 1:1, indicando que o servidor está respondendo a cada pacote enviado pelo cliente. No entanto, o tamanho médio dos pacotes recebidos é muito grande (2319 bytes), o que sugere que o cliente está enviando pacotes com conteúdo significativo, em vez de apenas varredura ou tentativas de autenticação. Além disso, a falta de repetição de pacotes e a ausência de flags de erro (RST) sugerem que o fluxo não é um ataque de força bruta ou um reconhecimento de rede. Portanto, a categoria mais apropriada é CAT-DoS, Negação de Serviço."
+1978472,DoS Slowhttptest,CAT-DoS,CAT-SCAN,False,1,3.58,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca mínima de pacotes extremamente pequenos (0 bytes), sem payload de aplicação, o que é característico de um SCAN."
+1974902,DoS slowloris,CAT-DoS,CAT-SCAN,False,1,3.65,"CAT-SCAN
+
+Justificativa: O fluxo apresenta apenas dois pacotes enviados pelo cliente e um pacote recebido pelo servidor, com flags SYN e ACK, indicando uma varredura de portas ou serviços."
+562375,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,3.85,"CAT-DoS
+
+Justificativa: O fluxo apresenta uma longa duração (~120s) e uma taxa de pacotes recebidos quase nula (~0 pacotes/s), indicando esgotamento de recursos via ataque lento (Slowloris)."
+427277,PortScan,CAT-SCAN,CAT-DoS,False,1,4.92,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto (~0.3s), mas a razão de pacotes recebidos (2) é significativamente maior do que os enviados (1), indicando que o servidor está respondendo a um número muito maior de pacotes do que o cliente enviou. Além disso, o tamanho médio dos pacotes recebidos é muito grande (1932 bytes), o que sugere que o servidor está enviando conteúdo de resposta, o que é típico de ataques de Negação de Serviço (DoS)."
+1374827,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.73,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+178891,DDoS,CAT-DoS,CAT-DoS,True,1,4.78,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto (~0.6s), mas a razão de pacotes recebidos (2) é significativamente maior do que os enviados (1), indicando que o servidor está respondendo a um número maior de pacotes do que o cliente enviou. Além disso, o tamanho médio dos pacotes recebidos é grande (1934 bytes), o que sugere que o servidor está processando e devolvendo conteúdo, o que é característico de uma negação de serviço."
+2361997,DoS GoldenEye,CAT-DoS,CAT-SCAN,False,1,3.58,"CAT-SCAN
+
+Justificativa: O fluxo apresenta uma troca mínima de pacotes extremamente pequenos (0 bytes), sem payload de aplicação, o que é característico de um SCAN."
+845082,BENIGN,CAT-INDETERMINADO,CAT-DoS,False,1,3.89,"CAT-DoS
+
+Justificativa: A longa duração (~117s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+1985781,DoS Hulk,CAT-DoS,CAT-INDETERMINADO,False,1,4.25,"CAT-INDETERMINADO
+
+Justificativa: A duração extremamente curta (~0.0 segundos) e a razão de pacotes recebidos maior que enviados (1:2) indicam que o fluxo pode ser uma falha de conexão ou telemetria benigna, mas não há evidências suficientes para classificá-lo como um ataque malicioso."
+1978857,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.83,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.1 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1945130,DoS slowloris,CAT-DoS,CAT-DoS,True,1,3.85,"CAT-DoS
+
+Justificativa: A longa duração (~104s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+426444,PortScan,CAT-SCAN,CAT-BOTNET,False,1,3.76,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~4101 pacotes/s) e a assimetria entre os sentidos (1:2) indicam atividade maliciosa característica de um botnet."
+1670262,BENIGN,CAT-INDETERMINADO,CAT-SCAN,False,1,3.85,"CAT-SCAN
+
+Justificativa: O fluxo apresenta apenas dois pacotes enviados pelo cliente, com o servidor não respondendo. A ausência de conteúdo nos pacotes recebidos e a presença de flag SYN indica uma varredura de portas, característica de um SCAN."
+1372231,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.73,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+22612,DDoS,CAT-DoS,CAT-DoS,True,1,4.26,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto (~0.9s), mas a razão de pacotes recebidos (2) é significativamente maior do que os enviados (1), indicando que o servidor está respondendo a um fluxo de pacotes de grande tamanho, o que é característico de uma Negação de Serviço (DoS)."
+2466136,DoS GoldenEye,CAT-DoS,CAT-SCAN,False,1,3.51,"CAT-SCAN
+
+Justificativa: A troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação, indica varredura de portas ou serviços."
+2056597,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.82,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O tamanho elevado do payload (1656 bytes) comprova tratar-se de Negação de Serviço, pois varreduras não carregam dados pesados."
+1632624,BENIGN,CAT-INDETERMINADO,CAT-BOTNET,False,1,3.82,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~154 pacotes/s) e a assimetria entre os sentidos (21 enviados vs 28 recebidos) indicam atividade maliciosa característica de um botnet."
+1979134,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.84,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.1 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1946840,DoS slowloris,CAT-DoS,CAT-INDETERMINADO,False,1,3.88,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam que o fluxo pode ser inofensivo, mas não há evidências suficientes para classificá-lo como um ataque malicioso conhecido."
+373003,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.76,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+1368218,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.73,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+412349,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,3.82,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e sem repetição anômala, combinada com o protocolo não-TCP (provavelmente UDP), não apresenta características típicas de ataque malicioso conhecido."
+45043,DDoS,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2902 bytes) atesta a intenção de degradação do serviço (DoS)."
+2453842,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.53,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2326 bytes) atesta a intenção de degradação do serviço (DoS)."
+2013876,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.71,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração prolongada (~98s) e uma resposta quase nula do servidor, indicando esgotamento de recursos via ataque lento (Slowloris)."
+1979548,DoS Slowhttptest,CAT-DoS,CAT-SCAN,False,1,3.57,"CAT-SCAN
+
+Justificativa: O fluxo apresenta troca mínima de pacotes extremamente pequenos (0 bytes), sem payload de aplicação, o que é característico de um SCAN."
+1441251,BENIGN,CAT-INDETERMINADO,CAT-BOTNET,False,1,3.74,"CAT-BOTNET
+
+Justificativa: A alta taxa de pacotes recebidos (~594 pacotes/s) e a ausência de conteúdo nos pacotes recebidos (0 bytes) indicam atividade maliciosa característica de um botnet."
+1958252,DoS slowloris,CAT-DoS,CAT-DoS,True,1,3.85,"CAT-DoS
+
+Justificativa: A longa duração (~103s) combinada com a resposta quase nula do servidor indica esgotamento de recursos via ataque lento (Slowloris). O tempo prolongado descarta a hipótese de um simples SCAN."
+370994,PortScan,CAT-SCAN,CAT-SCAN,True,1,3.77,"CAT-SCAN
+
+Justificativa: Troca mínima de pacotes extremamente pequenos (6 bytes), sem payload de aplicação. A ausência total de conteúdo é a assinatura de um SCAN, diferenciando-se de fluxos DoS ou WEB."
+1386470,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.74,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+115631,DDoS,CAT-DoS,CAT-DoS,True,1,3.54,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (2320 bytes) atesta a intenção de degradação do serviço (DoS)."
+260672,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,4.32,"CAT-INDETERMINADO
+
+Justificativa: A razão de pacotes enviados/recebidos é 1:1, indicando troca simétrica, e a taxa de pacotes recebidos é ~0 pacotes/s, sugerindo que o fluxo não é agressivo. Além disso, não há evidências de repetição anômala ou características típicas de ataques maliciosos conhecidos."
+2488204,DoS GoldenEye,CAT-DoS,CAT-INDETERMINADO,False,1,4.27,"CAT-INDETERMINADO
+
+Justificativa: A duração curta (~11.1s) e a troca simétrica de pacotes de tamanho médio (881 bytes) não configuram ataque Web, Botnet ou Força Bruta. A ausência de repetição anômala e a simetria entre os sentidos indicam apenas falha de conexão ou telemetria benigna."
+2012080,DoS Hulk,CAT-DoS,CAT-DoS,True,1,3.66,"CAT-DoS
+
+Justificativa: O tamanho elevado dos pacotes (1932 bytes) e a resposta quase nula do servidor indicam esgotamento de recursos via ataque lento (Slowloris)."
+1977144,DoS Slowhttptest,CAT-DoS,CAT-DoS,True,1,3.83,"A categoria que melhor descreve este fluxo é CAT-DoS.
+
+Justificativa: O fluxo tem uma duração prolongada (~63.1 segundos) e não há resposta do servidor, o que indica esgotamento de recursos via ataque lento (Slowloris)."
+1950386,DoS slowloris,CAT-DoS,CAT-INDETERMINADO,False,1,3.88,"CAT-INDETERMINADO
+
+Justificativa: A troca simétrica e a ausência de repetição anômala indicam que o fluxo pode ser inofensivo, mas não há evidências suficientes para classificá-lo como um ataque malicioso conhecido."
+544442,BENIGN,CAT-INDETERMINADO,CAT-INDETERMINADO,True,1,4.0,"CAT-INDETERMINADO
+
+Justificativa: A razão de pacotes enviados/recebidos é 1:1, indicando troca simétrica, e a duração do fluxo é de 116.4 segundos, o que não é característico de nenhum dos padrões maliciosos conhecidos."
+423033,PortScan,CAT-SCAN,CAT-DoS,False,1,4.9,"CAT-DoS
+
+Justificativa: O fluxo é extremamente curto (~0.5s), mas a razão de pacotes recebidos (2) é significativamente maior do que os enviados (1), indicando que o servidor está respondendo a um número muito maior de pacotes do que o cliente enviou. Além disso, o tamanho médio dos pacotes recebidos é muito grande (1932 bytes), o que sugere que o servidor está enviando conteúdo de resposta, o que é típico de ataques de Negação de Serviço (DoS)."
+1397162,Web Attack - Brute Force,CAT-WEB,CAT-WEB,True,1,3.73,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (694 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
+95778,DDoS,CAT-DoS,CAT-DoS,True,1,3.73,"CAT-DoS
+
+Justificativa: O fluxo tem uma duração curta, mas o tamanho dos pacotes é extremamente grande (2321 bytes), o que sugere que o ataque visa esgotar recursos do servidor."
+2177625,DoS GoldenEye,CAT-DoS,CAT-DoS,True,1,3.54,"CAT-DoS
+
+Justificativa: O tamanho maciço dos pacotes (1939 bytes) atesta a intenção de degradação do serviço (DoS)."
+2178469,BENIGN,CAT-INDETERMINADO,CAT-WEB,False,1,3.8,"CAT-WEB
+
+Justificativa: O alto volume de requisições com respostas de tamanho considerável (1238 bytes) indica exploração de aplicação web: o servidor processa e devolve conteúdo. O volume descarta varredura simples."
