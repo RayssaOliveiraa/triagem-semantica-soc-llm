@@ -178,10 +178,10 @@ def montar_prompt_cot(texto_fluxo):
 
 def montar_prompt_base(item, cfg):
     if cfg["definicoes"] == "enriquecidas":
-        # Chama a tua função antiga se quiseres rodar os testes B e C
+        # Variante com definições enriquecidas, usada nos testes B e C
         return montar_prompt_enriquecido(item["texto_serializado"])
     elif cfg["definicoes"] == "cot_negativo":
-        # Chama a nova função de Raciocínio (CoT)
+        # Variante com Chain-of-Thought e restrições negativas
         return montar_prompt_cot(item["texto_serializado"])
     return item["prompt_completo"]
 

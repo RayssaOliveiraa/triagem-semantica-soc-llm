@@ -1,24 +1,28 @@
 #!/usr/bin/env python3
 """
-inventario_rodadas.py — lista TODAS as execuções do Estágio 4 que existem no disco.
+inventario_rodadas.py — inventaria as execuções do Estágio 4 gravadas em disco.
 
-Por que existe: a linha da v2 na Tabela 5 declara 64,0% e 58,0% sobre 50 alertas,
-e esses dois números não aparecem no resumo_rodadas.csv nem em nenhum arquivo
-publicado. Este script lê todos os metricas_*.json de todas as subpastas e mostra,
-para cada execução: qual pool, qual few-shot, qual experimento, quantos alertas,
-quantos acertos e o F1 macro.
+Para que serve: dar rastreabilidade a cada número do Capítulo 5 e do Apêndice E.
+O script lê todos os metricas_*.json de todas as subpastas e imprime, para cada
+execução, a data, o pool de alertas, o arquivo de exemplos few-shot, o
+experimento, o número de alertas, os acertos e o F1 macro.
 
-Com isso você acha a rodada que gerou qualquer número do texto — ou descobre que
-ela não existe mais, que também é uma resposta.
+Com isso, qualquer número do texto pode ser associado à execução que o produziu:
+basta localizar a linha cujo n e cujos acertos correspondem. É o mesmo princípio
+da tabela "qual arquivo sustenta qual número" do README, aplicado execução por
+execução.
 
-Serve ainda para preencher a coluna de extrator da Tabela E.1 (Apêndice E), porque
-lista as 18 execuções com data e configuração.
+Complementa o resumo_rodadas.csv, produzido por src/reavaliar_extracao.py. Os
+dois leem os mesmos arquivos, com finalidades distintas: o resumo consolida as
+métricas e reaplica os três extratores de categoria, enquanto este script
+inventaria o que existe, sem reprocessar as respostas, e aceita filtro e
+exportação.
 
 Uso:
-    python inventario_rodadas.py
-    python inventario_rodadas.py --raiz C:\\Users\\rayssa\\Documents\\tcc
-    python inventario_rodadas.py --contendo v2      # só as que usam few-shot v2
-    python inventario_rodadas.py --csv inventario.csv
+    python3 inventario_rodadas.py
+    python3 inventario_rodadas.py --raiz resultados
+    python3 inventario_rodadas.py --contendo v2      # só as que usam few-shot v2
+    python3 inventario_rodadas.py --csv inventario.csv
 """
 
 import argparse
@@ -116,10 +120,12 @@ def main():
                 w.writerow({k: l.get(k, "") for k in campos})
         print(f"\nGravado: {args.csv}")
 
-    print("\nCOMO LER: procure a linha cujo 'n' e 'acertos' batem com o número que você")
-    print("quer rastrear. Para a linha da v2 da Tabela 5, procure n=50 com acurácia 64,0%")
-    print("(32 acertos) e 58,0% (29 acertos). Se não houver nenhuma, a rodada não existe")
-    print("mais no disco e o caminho é reexecutar.")
+    print("\nCOMO LER: para rastrear um número do texto, localize a linha cujo 'n' e")
+    print("cujos 'acertos' correspondem a ele. A coluna 'few-shot' identifica a versão")
+    print("do prompt e a coluna 'pool' identifica o conjunto de alertas, de modo que as")
+    print("três juntas determinam a configuração da execução. Rodadas com a mesma")
+    print("configuração e mesma data produzem o mesmo resultado, porque todo o Estágio 4")
+    print("usa temperatura 0 e semente 42.")
 
 
 if __name__ == "__main__":

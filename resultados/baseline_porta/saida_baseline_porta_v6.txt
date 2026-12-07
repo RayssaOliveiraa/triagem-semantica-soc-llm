@@ -1,8 +1,4 @@
-
-  Mais de um arquivo serve como resultado do if:
-    1. resultados/v6_principal/resultados_prompts_final_300_if_F_v6_sem_cot_20261005_2223.json
-    2. resultados/v8_sensibilidade/resultados_prompts_final_300_if_F_v6_sem_cot_20261104_1042.json
-  sem terminal interativo: usando o primeiro, resultados/v6_principal/resultados_prompts_final_300_if_F_v6_sem_cot_20261005_2223.json
+procurando a partir de: resultados/v6_principal
 
   pool      : resultados/v6_principal/prompts_final_300_if.json
   resultado : resultados/v6_principal/resultados_prompts_final_300_if_F_v6_sem_cot_20261005_2223.json
@@ -30,11 +26,6 @@ ISOLATION FOREST  (300 alertas, 31 portas distintas)
       8080    20 CAT-BOTNET                   20     20
        444    20 CAT-INTRUSION                20     17
         53     8 CAT-INDETERMINADO             8      8
-
-  Mais de um arquivo serve como resultado do svm:
-    1. resultados/v6_principal/resultados_prompts_final_300_svm_F_v6_sem_cot_20261005_2301.json
-    2. resultados/v8_sensibilidade/resultados_prompts_final_300_svm_F_v6_sem_cot_20261104_1122.json
-  sem terminal interativo: usando o primeiro, resultados/v6_principal/resultados_prompts_final_300_svm_F_v6_sem_cot_20261005_2301.json
 
   pool      : resultados/v6_principal/prompts_final_300_svm.json
   resultado : resultados/v6_principal/resultados_prompts_final_300_svm_F_v6_sem_cot_20261005_2301.json

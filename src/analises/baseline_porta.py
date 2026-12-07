@@ -2,8 +2,8 @@
 """
 baseline_porta.py — linhas de base triviais contra o resultado do LLM.
 
-Responde à pergunta que a banca vai fazer: o LLM acrescenta algo além de
-ler a porta de destino?
+Responde a uma pergunta de validade: a concordância do LLM com o gabarito
+acrescenta algo além do que a porta de destino já informa?
 
 Compara três classificadores sobre os mesmos 300 alertas de cada pool:
 
