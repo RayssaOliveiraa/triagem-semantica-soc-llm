@@ -221,7 +221,7 @@ aqui são posteriores a ele, e vale saber por que existem e o que não são:
 |---|---|---|
 | `resultados/sem_porta/saida_if/` | 187/300 no Isolation Forest | controle com a porta de destino removida do alerta, dos fluxos de exemplo e das justificativas; delimita quanto da concordância vinha desse único campo (Seção 5.4.3) |
 | `resultados/sem_porta/saida_svm/` | 181/300 no One-Class SVM | idem |
-| `resultados/ablacao/v2_ablacao_if/` | 32/50 | recupera o F1 macro da variante v2, que faltava na Tabela 5 |
+| `resultados/ablacao/v2_ablacao_if/` | 32/50 | publica o dado bruto por trás da linha da v2 na Tabela 5, sobre os mesmos 50 alertas das linhas da v6 e da v7 |
 | `resultados/ablacao/v2_ablacao_svm/` | 29/50 | idem |
 
 As duas primeiras são **controle**, não um segundo resultado a escolher: mudam um
